@@ -2,6 +2,12 @@
 
 Get the BC Knowledge Base MCP Server running in minutes with this step-by-step installation guide.
 
+## ✨ Quick Install for VS Code
+
+[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22--package%3Dbckb-mcp-server%40alpha%22%2C%22bckb-server%22%5D%7D)
+
+*One-click installation for VS Code or VS Code Insiders. After installation, switch to Agent Mode and refresh the tools list.*
+
 ## 📋 Prerequisites
 
 ### System Requirements
@@ -143,14 +149,14 @@ Install the BC Knowledge Base extension:
 code --install-extension bc-knowledgebase.mcp-integration
 ```
 
-Or configure manually in `settings.json`:
+Or configure manually in `mcp.json`:
 
 ```json
 {
-  "mcp.servers": {
-    "bc-knowledge": {
-      "command": "bc-mcp",
-      "args": ["--vscode-mode"]
+  "servers": {
+    "bckb": {
+        "command": "npx",
+        "args": ["--package=bckb-mcp-server@alpha", "bckb-server"]
     }
   }
 }
