@@ -1,10 +1,18 @@
-# Business Central Knowledge Base MCP Server v1.0.0
+# Business Central Knowledge Base MCP Server v1.0.1
 
 [![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bckb-mcp-server%22%5D%7D)
 
-**🎉 Welcome to v1.0.0!** Transform your Business Central development with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
+**🎉 Welcome to v1.0.1!** Transform your Business Central development with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
 
-## 🚀 **NEW in v1.0.0: Workflow Orchestration**
+## � **NEW in v1.0.1: Enhanced Discovery**
+
+**Fixed Workflow Routing** - Resolves issues with workflow prompt discovery and routing:
+- ✅ **Fixed "new developer onboarding" prompt** - Now properly routes to onboard-developer workflow
+- ✅ **Enhanced workflow name mapping** - All 9 workflow prompts work reliably
+- ✅ **Improved agentic discovery** - Better support for AI agents finding the right workflows
+- 📋 **Coming in v1.1.0** - Streamlined 8-tool interface for enhanced discoverability
+
+## 🚀 **v1.0.0: Workflow Orchestration Foundation**
 
 Experience revolutionary **persona-driven development workflows** that guide you through systematic BC development challenges:
 

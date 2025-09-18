@@ -506,9 +506,9 @@ Reference your company's BC knowledge:
 
 ### **Scenario 2: New Developer Onboarding** 👨‍💻
 **When**: New team member joins BC development
-**Workflow**: `workflow_new_developer_onboarding`
-**Specialists**: Maya → Alex → Sam → Quinn
-**Outcome**: Structured learning path with BC best practices
+**Workflow**: `workflow_new_developer_onboarding` *(Fixed in v1.0.1)*
+**Specialists**: Maya → Sam → Alex → Dean → Quinn → Roger  
+**Outcome**: Structured 6-phase learning path with BC fundamentals through code review
 
 ```
 workflow_new_developer_onboarding({
@@ -516,6 +516,7 @@ workflow_new_developer_onboarding({
   focus_area: "development"
 })
 ```
+*Note: This workflow had routing issues in v1.0.0 - fully resolved in v1.0.1*
 
 ### **Scenario 3: Pre-Production Review** 🔍
 **When**: Need comprehensive solution analysis before deployment

@@ -1,12 +1,12 @@
-# MCP Tools Reference# MCP Tools Reference
+# MCP Tools Reference
+
+Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.1. Experience revolutionary **constitutional governance** with **14 AI specialists** through **workflow orchestration** and **9 MCP prompts**.
+
+> **🎯 v1.0.1 Updates**: Fixed workflow prompt routing issue - "new developer onboarding" now properly triggers the onboarding workflow. Coming in v1.1.0: Streamlined 8-tool interface for improved agentic discovery and usability.
 
 
 
-Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.0. Experience revolutionary **constitutional governance** with **14 AI specialists** through **workflow orchestration** and **9 MCP prompts**.Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server. These tools give AI assistants intelligent access to Business Central knowledge, analysis capabilities, and systematic methodologies.
-
-
-
-## 🚀 1.0.0 Revolutionary Features## 📋 Quick Reference
+##  Quick Reference
 
 
 

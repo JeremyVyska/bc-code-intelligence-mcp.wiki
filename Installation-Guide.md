@@ -1,8 +1,10 @@
 # Installation Guide
 
-Experience the revolutionary 1.0.0 workflow orchestration system with **constitutional governance** and **14 AI specialists** in minutes. Transform your BC development with persona-driven workflows and systematic analysis.
+Experience the revolutionary 1.0.1 workflow orchestration system with **constitutional governance** and **14 AI specialists** in minutes. Transform your BC development with persona-driven workflows and systematic analysis.
 
-## 🚀 Revolutionary 1.0.0 Features
+> **🎯 v1.0.1 Updates**: Fixed workflow prompt routing - "new developer onboarding" now properly triggers the onboarding workflow.
+
+## 🚀 Revolutionary 1.0.1 Features
 
 ### ⚡ MCP Prompts: The Game-Changing Interface
 **9 Workflow Prompts** work instantly in any MCP-compatible client:
