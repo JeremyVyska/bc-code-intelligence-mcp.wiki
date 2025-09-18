@@ -1,10 +1,18 @@
 # Installation Guide
 
-Experience the revolutionary 1.0.1 workflow orchestration system with **constitutional governance** and **14 AI specialists** in minutes. Transform your BC development with persona-driven workflows and systematic analysis.
+Experience the revolutionary 1.1.0 workflow orchestration system with **contract validation**, **constitutional governance** and **14 AI specialists** in minutes. Transform your BC development with persona-driven workflows and systematic analysis.
 
-> **🎯 v1.0.1 Updates**: Fixed workflow prompt routing - "new developer onboarding" now properly triggers the onboarding workflow.
+> **🛡️ v1.1.0 Updates**: Zero Dead Ends Guarantee - Comprehensive contract validation system ensures all MCP tools work reliably for AI agents.
 
-## 🚀 Revolutionary 1.0.1 Features
+## 🚀 Revolutionary 1.1.0 Features
+
+### 🛡️ Contract Validation System: Zero Dead Ends
+**Production-Ready Reliability** with automated contract validation:
+- ✅ **Automated Contract Validation**: All tool schemas verified against implementations
+- ✅ **CI/CD Integration**: GitHub Actions prevent releases with dead ends
+- ✅ **Runtime Validation**: Server startup contract checking
+- ✅ **Zero Dead Ends**: All 8 tools guaranteed to work with AI agents
+- ✅ **Developer Guidelines**: Prevention documentation and processes
 
 ### ⚡ MCP Prompts: The Game-Changing Interface
 **9 Workflow Prompts** work instantly in any MCP-compatible client:
