@@ -1,8 +1,15 @@
-# Business Central Knowledge Base MCP Server v1.0.1
+# Busi## 🎯 **NEW in v1.0.2: Streamlined Tool Interface**
+
+**Tool Compaction for Enhanced AI Discovery** - Reduced from 19 tools to 8 intelligent tools:
+- ✅ **8 Core Tools with Smart Routing** - Improved AI agent discovery and usability
+- ✅ **Intelligent Tool Delegation** - All previous functionality preserved through smart routing
+- ✅ **Enhanced Onboarding Detection** - `ask_bc_expert` auto-detects "took over app" scenarios
+- ✅ **Consolidated Workflow Starter** - One `start_bc_workflow` tool replaces 9 individual prompts
+- ✅ **Meta-Help Tool** - `get_bc_help` provides contextual guidance for next actionsntral Knowledge Base MCP Server v1.0.2
 
 [![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bckb-mcp-server%22%5D%7D)
 
-**🎉 Welcome to v1.0.1!** Transform your Business Central development with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
+**🎉 Welcome to v1.0.2!** Transform your Business Central development with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
 
 ## � **NEW in v1.0.1: Enhanced Discovery**
 

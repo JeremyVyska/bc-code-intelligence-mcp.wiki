@@ -1,434 +1,866 @@
-# MCP Tools Reference
-
-Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.1. Experience revolutionary **constitutional governance** with **14 AI specialists** through **workflow orchestration** and **9 MCP prompts**.
-
-> **🎯 v1.0.1 Updates**: Fixed workflow prompt routing issue - "new developer onboarding" now properly triggers the onboarding workflow. Coming in v1.1.0: Streamlined 8-tool interface for improved agentic discovery and usability.
+# MCP Tools Reference# MCP Tools Reference
 
 
 
-##  Quick Reference
+Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.2. Experience revolutionary **constitutional governance** with **14 AI specialists** through **streamlined 8-tool interface** for enhanced agentic discovery and usability.Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.2. Experience revolutionary **constitutional governance** with **14 AI specialists** through **streamlined 8-tool interface** for enhanced agentic discovery and usability.
 
 
 
-### ⚡ MCP Prompts: Client-Agnostic Workflow Orchestration| Tool Category | Tools | Purpose |
+> **🎯 v1.0.2 Updates**: **Streamlined to 8 Core Tools** - Consolidated from 19 tools to 8 intelligent tools with smart routing for improved AI agent discovery and usability. All previous functionality preserved through intelligent delegation.> **🎯 v1.0.2 Updates**: **Streamlined to 8 Core Tools** - Consolidated from 19 tools to 8 intelligent tools with smart routing for improved AI agent discovery and usability. All previous functionality preserved through intelligent delegation.
 
-**9 Universal Prompts** that work in VS Code, Claude Desktop, Cursor, and any MCP-compatible client:|---------------|-------|---------|
 
-| **🔄 Workflow Orchestration** | `advance_workflow`, `get_workflow_status`, `get_workflow_guidance` | Manage persona-driven development workflows |
 
-```yaml| **🎯 MCP Prompts** | 9 workflow prompts | Discoverable workflow initiation |
+## 🎯 8 Core Tools Overview## 🎯 8 Core Tools Overview
 
-constitutional_governance:| **👥 Specialist Consultation** | `consult_bc_specialist`, `get_specialist_roster` | AI persona consultation and expertise |
 
-  security_absolute_authority: "BC Security Auditor constitutional override in all security matters"| **🔍 Knowledge Discovery** | `find_bc_topics`, `get_topic_content` | Find and retrieve BC knowledge |
 
-  quality_standards_enforcement: "Constitutional constraints prevent quality shortcuts"| **🔧 Code Analysis** | `analyze_code_patterns`, `get_optimization_workflow` | Analyze AL code for issues and patterns |
+### Streamlined Tool Interface### Streamlined Tool Interface
 
-  specialist_domain_authority: "Domain experts have constitutional authority in their expertise areas"| **📋 Methodology** | `load_methodology`, `get_phase_guidance`, `validate_completeness` | Systematic workflows and analysis |
 
-  systematic_workflow_validation: "Multi-phase constitutional gates ensure reliable outcomes"| **⚙️ System Management** | `get_layer_info`, `get_configuration_status`, `get_system_analytics` | System configuration and monitoring |
 
-```
+**8 Intelligent Tools** designed for optimal AI agent discovery and workflow orchestration:**8 Intelligent Tools** designed for optimal AI agent discovery and workflow orchestration:
 
-## � Workflow Orchestration Tools
 
-### 🎯 Constitutional Specialist System
 
-**14 AI Specialists** with **constitutional authority** and **domain expertise**:The BCKB MCP Server provides a complete workflow orchestration system with persona-driven development pipelines. These tools enable structured, methodical approaches to BC development challenges.
+```yaml```yaml
 
-- **Absolute Authority**: BC Security Auditor overrides all other recommendations for security
+constitutional_governance:constitutional_governance:
 
-- **Quality Gates**: Constitutional constraints enforced throughout workflow execution  ### MCP Prompts (Workflow Initiation)
+  security_absolute_authority: "BC Security Auditor constitutional override in all security matters"  security_absolute_authority: "BC Security Auditor constitutional override in all security matters"
 
-- **Multi-Specialist Coordination**: Automatic collaboration for complex challenges
+  quality_standards_enforcement: "Constitutional constraints prevent quality shortcuts"  quality_standards_enforcement: "Constitutional constraints prevent quality shortcuts"
+
+  specialist_domain_authority: "Domain experts have constitutional authority in their expertise areas"  specialist_domain_authority: "Domain experts have constitutional authority in their expertise areas"
+
+  systematic_workflow_validation: "Multi-phase constitutional gates ensure reliable outcomes"  systematic_workflow_validation: "Multi-phase constitutional gates ensure reliable outcomes"
+
+``````
+
+
+
+## 📋 Quick Reference## 📋 Quick Reference
+
+
+
+| Tool | Purpose | Key Features || Tool | Purpose | Key Features |
+
+|------|---------|--------------||------|---------|--------------|
+
+| **🔍 `find_bc_knowledge`** | Search topics, specialists, workflows | Universal BC knowledge discovery || **🔍 `find_bc_knowledge`** | Search topics, specialists, workflows | Universal BC knowledge discovery |
+
+| **🤖 `ask_bc_expert`** | Ask any BC question with auto-specialist selection | Smart routing with onboarding detection || **🤖 `ask_bc_expert`** | Ask any BC question with auto-specialist selection | Smart routing with onboarding detection |
+
+| **⚙️ `analyze_al_code`** | Code analysis with workflow recommendations | Workspace analysis + improvement suggestions || **⚙️ `analyze_al_code`** | Code analysis with workflow recommendations | Workspace analysis + improvement suggestions |
+
+| **📖 `get_bc_topic`** | Get detailed topic content with samples | Complete knowledge retrieval || **📖 `get_bc_topic`** | Get detailed topic content with samples | Complete knowledge retrieval |
+
+| **🚀 `start_bc_workflow`** | Start any BC development workflow | Replaces 9 individual workflow prompts || **🚀 `start_bc_workflow`** | Start any BC development workflow | Replaces 9 individual workflow prompts |
+
+| **➡️ `advance_workflow`** | Progress to next workflow phase | Continuation of active workflows || **➡️ `advance_workflow`** | Progress to next workflow phase | Continuation of active workflows |
+
+| **❓ `get_workflow_help`** | Workflow guidance and status | Phase assistance and methodology || **❓ `get_workflow_help`** | Workflow guidance and status | Phase assistance and methodology |
+
+| **🆘 `get_bc_help`** | Meta-tool for context analysis | Suggests next actions and tools || **🆘 `get_bc_help`** | Meta-tool for context analysis | Suggests next actions and tools |
+
+
+
+## 🎯 Intelligent Tool Routing## � Workflow Orchestration Tools
+
+
+
+### Smart Workflow Detection### 🎯 Constitutional Specialist System
+
+
+
+The `ask_bc_expert` tool includes intelligent routing that detects common scenarios:**14 AI Specialists** with **constitutional authority** and **domain expertise**:The BCKB MCP Server provides a complete workflow orchestration system with persona-driven development pipelines. These tools enable structured, methodical approaches to BC development challenges.
+
+
+
+```typescript- **Absolute Authority**: BC Security Auditor overrides all other recommendations for security
+
+// Onboarding Detection Examples
+
+"I took over this BC app and need help"- **Quality Gates**: Constitutional constraints enforced throughout workflow execution  ### MCP Prompts (Workflow Initiation)
+
+"New to Business Central development"  
+
+"Inherited legacy BC codebase"- **Multi-Specialist Coordination**: Automatic collaboration for complex challenges
+
+// Auto-triggers: developer-onboarding workflow
 
 - **Systematic Validation**: Proven methodologies with constitutional compliance checking**9 Discoverable Workflow Prompts** - Use these prompts in any MCP-compatible client to start guided workflows:
 
+// Performance Issues
 
+"App is running slowly"
 
-## 📋 Quick Reference| Prompt Name | Purpose | Key Parameters |
+"Performance problems with large datasets"
+
+// Auto-routes to: BC Performance Analyst + performance-analysis workflow## 📋 Quick Reference| Prompt Name | Purpose | Key Parameters |
+
+```
 
 |-------------|---------|----------------|
 
+### Constitutional Specialist System
+
 | Tool Category | Tools | Purpose || `workflow_code_optimization` | Systematic code optimization with performance analysis | `code_location` |
+
+**14 AI Specialists** with **constitutional authority** and **domain expertise**:
 
 |---------------|-------|---------|| `workflow_architecture_review` | Comprehensive solution architecture evaluation | `scope` |
 
-| **🔄 Workflow Orchestration** | `advance_workflow`, `get_workflow_status`, `get_workflow_guidance` | Constitutional governance with specialist coordination || `workflow_security_audit` | Security analysis and compliance verification | `audit_scope` |
+- **Absolute Authority**: BC Security Auditor overrides all other recommendations for security
 
-| **🎯 MCP Prompts** | 9 universal workflow prompts | Client-agnostic constitutional workflow initiation || `workflow_performance_analysis` | Performance bottleneck identification | `performance_concern` |
+- **Quality Gates**: Constitutional constraints enforced throughout workflow execution  | **🔄 Workflow Orchestration** | `advance_workflow`, `get_workflow_status`, `get_workflow_guidance` | Constitutional governance with specialist coordination || `workflow_security_audit` | Security analysis and compliance verification | `audit_scope` |
 
-| **👥 Specialist Consultation** | `consult_bc_specialist`, `get_specialist_roster` | AI persona consultation with constitutional authority || `workflow_integration_design` | Robust integration pattern development | `integration_type` |
+- **Multi-Specialist Coordination**: Automatic collaboration for complex challenges
 
-| **⚖️ Constitutional Engine** | `validate_constitutional_compliance`, `get_constitutional_status` | Quality gate enforcement and governance validation || `workflow_upgrade_planning` | BC version upgrade with risk assessment | `current_version`, `target_version` |
+- **Systematic Validation**: Proven methodologies with constitutional compliance checking| **🎯 MCP Prompts** | 9 universal workflow prompts | Client-agnostic constitutional workflow initiation || `workflow_performance_analysis` | Performance bottleneck identification | `performance_concern` |
 
-| **🔍 Knowledge Discovery** | `find_bc_topics`, `get_topic_content` | Find and retrieve BC knowledge with version compatibility || `workflow_testing_strategy` | Comprehensive testing approach development | `testing_scope` |
 
-| **🔧 Code Analysis** | `analyze_code_patterns`, `get_optimization_workflow` | Constitutional code analysis with specialist validation || `workflow_new_developer_onboarding` | Structured developer guidance | `experience_level`, `focus_area` |
 
-| **📋 Methodology** | `load_methodology`, `get_phase_guidance`, `validate_completeness` | Systematic workflows with constitutional gates || `workflow_pure_review` | Analysis-only workflow without changes | `review_target`, `review_depth` |
+---| **👥 Specialist Consultation** | `consult_bc_specialist`, `get_specialist_roster` | AI persona consultation with constitutional authority || `workflow_integration_design` | Robust integration pattern development | `integration_type` |
 
-| **⚙️ System Management** | `get_layer_info`, `get_configuration_status`, `get_system_analytics` | Layer-based specialist configuration and monitoring |
 
-### `advance_workflow`
 
-## 🎯 MCP Prompts: Universal Workflow Interface
+## 🔍 Core Tools Reference| **⚖️ Constitutional Engine** | `validate_constitutional_compliance`, `get_constitutional_status` | Quality gate enforcement and governance validation || `workflow_upgrade_planning` | BC version upgrade with risk assessment | `current_version`, `target_version` |
 
-**Purpose**: Progress a workflow session to the next phase with current phase results.
 
-The revolutionary **9 MCP Prompts** provide client-agnostic access to constitutional governance workflows. Use these prompts in any MCP-compatible client to experience systematic, specialist-driven development with constitutional validation.
 
-**Input Parameters**:
+### 1. `find_bc_knowledge`| **🔍 Knowledge Discovery** | `find_bc_topics`, `get_topic_content` | Find and retrieve BC knowledge with version compatibility || `workflow_testing_strategy` | Comprehensive testing approach development | `testing_scope` |
 
-### Core MCP Prompts```typescript
 
-{
 
-| Prompt | Specialist Leader | Constitutional Authority | Purpose |  workflow_id: string;        // Required: ID of the workflow session
+**Purpose**: Universal BC knowledge discovery - search topics, specialists, or workflows.| **🔧 Code Analysis** | `analyze_code_patterns`, `get_optimization_workflow` | Constitutional code analysis with specialist validation || `workflow_new_developer_onboarding` | Structured developer guidance | `experience_level`, `focus_area` |
 
-|--------|------------------|-------------------------|---------|  phase_results?: string;     // Summary of work completed in current phase
 
-| **`Analyze Performance`** | BC Performance Analyst | Performance standards enforcement | Constitutional performance optimization with safety validation |  specialist_notes?: string;  // Additional notes from current phase specialist
 
-| **`Conduct Security Review`** | BC Security Auditor | **Absolute security authority** | Security analysis with constitutional compliance enforcement |}
+**Input Parameters**:| **📋 Methodology** | `load_methodology`, `get_phase_guidance`, `validate_completeness` | Systematic workflows with constitutional gates || `workflow_pure_review` | Analysis-only workflow without changes | `review_target`, `review_depth` |
 
-| **`Review Architecture`** | BC Solutions Architect | Architectural integrity validation | Comprehensive architecture assessment with constitutional standards |```
+```typescript
 
-| **`Code Quality Assessment`** | BC Code Quality Specialist | Quality standards enforcement | Constitutional code quality validation and improvement |
+{| **⚙️ System Management** | `get_layer_info`, `get_configuration_status`, `get_system_analytics` | Layer-based specialist configuration and monitoring |
 
-| **`Error Analysis`** | BC Debugging Specialist | Error resolution authority | Systematic error investigation with root cause analysis |**Output**: Workflow status with updated phase information, progress percentage, and next actions.
+  query: string;                    // Required: Search query or question
 
-| **`API Design Review`** | BC API Designer | API standards enforcement | RESTful API design with security and documentation validation |
+  search_type?: 'topics' | 'specialists' | 'workflows' | 'all';  // Default: 'all'### `advance_workflow`
 
-| **`Data Architecture Review`** | BC Database Architect | Data safety authority | Database design with constitutional safety guarantees |**Example Usage**:
+  bc_version?: string;              // Optional: BC version filter
 
-| **`Integration Strategy`** | BC Integration Specialist | Integration pattern authority | Robust integration design with best practices enforcement |```typescript
+  limit?: number;                   // Default: 10## 🎯 MCP Prompts: Universal Workflow Interface
+
+}
+
+```**Purpose**: Progress a workflow session to the next phase with current phase results.
+
+
+
+**Output**: Search results with relevance scores, specialist recommendations, and suggested workflows.The revolutionary **9 MCP Prompts** provide client-agnostic access to constitutional governance workflows. Use these prompts in any MCP-compatible client to experience systematic, specialist-driven development with constitutional validation.
+
+
+
+**Example Usage**:**Input Parameters**:
+
+```typescript
+
+find_bc_knowledge({### Core MCP Prompts```typescript
+
+  query: "SIFT technology performance optimization",
+
+  search_type: "topics",{
+
+  bc_version: "BC22"
+
+})| Prompt | Specialist Leader | Constitutional Authority | Purpose |  workflow_id: string;        // Required: ID of the workflow session
+
+
+
+find_bc_knowledge({|--------|------------------|-------------------------|---------|  phase_results?: string;     // Summary of work completed in current phase
+
+  query: "Who can help with API design patterns?",
+
+  search_type: "specialists"| **`Analyze Performance`** | BC Performance Analyst | Performance standards enforcement | Constitutional performance optimization with safety validation |  specialist_notes?: string;  // Additional notes from current phase specialist
+
+})
+
+```| **`Conduct Security Review`** | BC Security Auditor | **Absolute security authority** | Security analysis with constitutional compliance enforcement |}
+
+
+
+### 2. `ask_bc_expert`| **`Review Architecture`** | BC Solutions Architect | Architectural integrity validation | Comprehensive architecture assessment with constitutional standards |```
+
+
+
+**Purpose**: Ask any BC question with automatic specialist selection and smart onboarding detection.| **`Code Quality Assessment`** | BC Code Quality Specialist | Quality standards enforcement | Constitutional code quality validation and improvement |
+
+
+
+**Input Parameters**:| **`Error Analysis`** | BC Debugging Specialist | Error resolution authority | Systematic error investigation with root cause analysis |**Output**: Workflow status with updated phase information, progress percentage, and next actions.
+
+```typescript
+
+{| **`API Design Review`** | BC API Designer | API standards enforcement | RESTful API design with security and documentation validation |
+
+  question: string;                 // Required: Your BC development question
+
+  context?: string;                 // Optional: Project/code context| **`Data Architecture Review`** | BC Database Architect | Data safety authority | Database design with constitutional safety guarantees |**Example Usage**:
+
+  preferred_specialist?: string;    // Optional: specific specialist
+
+}| **`Integration Strategy`** | BC Integration Specialist | Integration pattern authority | Robust integration design with best practices enforcement |```typescript
+
+```
 
 | **`Development Guidance`** | Context-based selection | Multi-specialist coordination | Adaptive specialist selection based on development context |advance_workflow({
 
-  workflow_id: "workflow-abc123",
+**Smart Features**:
 
-### MCP Prompt Usage Patterns  phase_results: "Completed performance analysis. Identified 3 SIFT violations in table extension. Recommended query optimization for customer lookup.",
+- **Onboarding Detection**: Phrases like "took over this app" auto-start onboarding workflow  workflow_id: "workflow-abc123",
 
-  specialist_notes: "Consider implementing table keys for better performance"
+- **Auto-Specialist Selection**: Routes questions to appropriate domain experts
 
-#### 1. Performance Analysis with Constitutional Validation})
+- **Workflow Suggestions**: Recommends systematic workflows based on question type### MCP Prompt Usage Patterns  phase_results: "Completed performance analysis. Identified 3 SIFT violations in table extension. Recommended query optimization for customer lookup.",
 
-```yaml```
 
-prompt: "Analyze Performance: Customer list page loading slowly in production"
+
+**Example Usage**:  specialist_notes: "Consider implementing table keys for better performance"
+
+```typescript
+
+ask_bc_expert({#### 1. Performance Analysis with Constitutional Validation})
+
+  question: "I took over this BC app and it's running slowly",
+
+  context: "Legacy BC19 app with customer extensions"```yaml```
+
+})
+
+// Auto-detects: Onboarding scenario + Performance issuesprompt: "Analyze Performance: Customer list page loading slowly in production"
+
+// Routes to: Developer onboarding workflow + BC Performance Analyst
 
 ### `get_workflow_status`
 
-specialist_activation:
+ask_bc_expert({
 
-  primary: "BC Performance Analyst"**Purpose**: Get current status and progress of a workflow session.
+  question: "How do I implement secure API endpoints?",specialist_activation:
 
-  supporting: ["BC Database Architect", "BC Code Quality Specialist"]
+  context: "Building REST API for external integration"
 
-  **Input Parameters**:
+})  primary: "BC Performance Analyst"**Purpose**: Get current status and progress of a workflow session.
 
-constitutional_gates:```typescript
+// Routes to: BC Security Auditor + BC API Designer
 
-  - "Performance baselines established"{
-
-  - "Database safety validated"  workflow_id: string;  // Required: ID of the workflow session to check
-
-  - "Code quality maintained"}
-
-  - "Measurable improvements verified"```
+```  supporting: ["BC Database Architect", "BC Code Quality Specialist"]
 
 
 
-expected_workflow:**Output**: Complete workflow state including current phase, specialists, progress, constitutional gates, and methodology validation results.
+### 3. `analyze_al_code`  **Input Parameters**:
 
-  phase_1: "Performance baseline establishment (constitutional requirement)"
 
-  phase_2: "Systematic bottleneck identification"**Example Usage**:
+
+**Purpose**: Comprehensive AL code analysis with workflow recommendations.constitutional_gates:```typescript
+
+
+
+**Input Parameters**:  - "Performance baselines established"{
+
+```typescript
+
+{  - "Database safety validated"  workflow_id: string;  // Required: ID of the workflow session to check
+
+  code: string;                     // Required: AL code or "workspace"
+
+  analysis_type?: 'performance' | 'quality' | 'security' | 'patterns' | 'comprehensive';  - "Code quality maintained"}
+
+  bc_version?: string;              // Optional: version-specific analysis
+
+  suggest_workflows?: boolean;      // Default: true  - "Measurable improvements verified"```
+
+}
+
+```
+
+
+
+**Analysis Types**:expected_workflow:**Output**: Complete workflow state including current phase, specialists, progress, constitutional gates, and methodology validation results.
+
+- **Performance**: SIFT optimization, SetLoadFields usage, query patterns
+
+- **Quality**: Code structure, best practices, maintainability  phase_1: "Performance baseline establishment (constitutional requirement)"
+
+- **Security**: Security patterns, permission validation
+
+- **Patterns**: Design patterns, architectural analysis  phase_2: "Systematic bottleneck identification"**Example Usage**:
+
+- **Comprehensive**: All analysis types combined
 
   phase_3: "Multi-specialist optimization coordination"```typescript
 
-  phase_4: "Constitutional validation and approval"get_workflow_status({
+**Example Usage**:
 
-```  workflow_id: "workflow-abc123"
+```typescript  phase_4: "Constitutional validation and approval"get_workflow_status({
+
+analyze_al_code({
+
+  code: "workspace",```  workflow_id: "workflow-abc123"
+
+  analysis_type: "performance",
+
+  bc_version: "BC22"})
 
 })
 
 #### 2. Security Review with Absolute Constitutional Authority```
 
-```yaml
+analyze_al_code({
 
-prompt: "Conduct Security Review: API endpoints flagged in security scan"**Response Structure**:
+  code: ````yaml
 
-```typescript
+    trigger OnInsert()
 
-specialist_activation:{
+    beginprompt: "Conduct Security Review: API endpoints flagged in security scan"**Response Structure**:
 
-  primary: "BC Security Auditor (ABSOLUTE AUTHORITY)"  workflow_id: string;
+        Customer.FindSet();
 
-  supporting: ["BC API Designer", "BC Code Quality Specialist"]  type: string;                    // e.g., "code-optimization"
+        while Customer.Next() do begin```typescript
+
+            // Process without SetLoadFields
+
+        end;specialist_activation:{
+
+    end;
+
+  `,  primary: "BC Security Auditor (ABSOLUTE AUTHORITY)"  workflow_id: string;
+
+  analysis_type: "comprehensive"
+
+})  supporting: ["BC API Designer", "BC Code Quality Specialist"]  type: string;                    // e.g., "code-optimization"
+
+```
 
     current_phase: number;           // Current phase index
 
+### 4. `get_bc_topic`
+
 constitutional_hierarchy:  total_phases: number;            // Total phases in pipeline
+
+**Purpose**: Get detailed content for a specific BC knowledge topic with examples and best practices.
 
   security_override: "BC Security Auditor constitutional authority overrides all other recommendations"  progress_percentage: number;     // Completion percentage
 
-  compliance_mandate: "Security constitutional constraints cannot be bypassed"  status: "active" | "paused" | "completed" | "cancelled";
+**Input Parameters**:
 
-  risk_assessment: "Comprehensive security risk evaluation required"  current_specialist: {            // Current phase specialist
+```typescript  compliance_mandate: "Security constitutional constraints cannot be bypassed"  status: "active" | "paused" | "completed" | "cancelled";
 
-    id: string;
+{
+
+  topic_id: string;                 // Required: Topic identifier  risk_assessment: "Comprehensive security risk evaluation required"  current_specialist: {            // Current phase specialist
+
+  include_samples?: boolean;        // Default: true
+
+}    id: string;
+
+```
 
 expected_workflow:    name: string;
 
-  phase_1: "Security threat assessment (constitutional requirement)"    specialization: string;
+**Example Usage**:
 
-  phase_2: "Vulnerability analysis with constitutional standards"  };
+```typescript  phase_1: "Security threat assessment (constitutional requirement)"    specialization: string;
 
-  phase_3: "Risk mitigation with constitutional approval"  next_specialist?: {              // Next phase specialist (if any)
+get_bc_topic({
 
-  phase_4: "Compliance validation and security gate enforcement"    id: string;
+  topic_id: "sift-technology-fundamentals",  phase_2: "Vulnerability analysis with constitutional standards"  };
 
-```    name: string;
+  include_samples: true
+
+})  phase_3: "Risk mitigation with constitutional approval"  next_specialist?: {              // Next phase specialist (if any)
+
+
+
+get_bc_topic({  phase_4: "Compliance validation and security gate enforcement"    id: string;
+
+  topic_id: "fielderror-validation-patterns"
+
+})```    name: string;
+
+```
 
     specialization: string;
+
+### 5. `start_bc_workflow`
 
 #### 3. Architecture Review with Integrity Validation  };
 
+**Purpose**: Start any BC development workflow - replaces the previous 9 individual workflow prompts.
+
 ```yaml  constitutional_gates: {          // BC development compliance
 
-prompt: "Review Architecture: Legacy extension modernization for BC 24"    extensibility_compliance: boolean;
+**Input Parameters**:
 
-    performance_consideration: boolean;
+```typescriptprompt: "Review Architecture: Legacy extension modernization for BC 24"    extensibility_compliance: boolean;
 
-specialist_activation:    test_coverage_planned: boolean;
+{
 
-  primary: "BC Solutions Architect"    // ... additional gates
+  workflow_type: 'code-optimization' | 'architecture-review' | 'security-audit' |     performance_consideration: boolean;
 
-  supporting: ["BC Security Auditor", "BC Performance Analyst", "BC Database Architect"]  };
+                 'performance-analysis' | 'integration-design' | 'upgrade-planning' | 
+
+                 'testing-strategy' | 'developer-onboarding' | 'pure-review';specialist_activation:    test_coverage_planned: boolean;
+
+  context: string;                  // Required: Project context
+
+  bc_version?: string;              // Optional: BC version  primary: "BC Solutions Architect"    // ... additional gates
+
+  additional_info?: object;         // Optional: workflow-specific context
+
+}  supporting: ["BC Security Auditor", "BC Performance Analyst", "BC Database Architect"]  };
+
+```
 
     methodology_state: {             // Integration with methodologies
 
-constitutional_constraints:    current_phase_methodology: string;
+**Available Workflows**:
 
-  architectural_principles: "System design must align with constitutional architectural standards"    validation_results: Array<...>;
+- **`code-optimization`**: Systematic code improvement with performance analysisconstitutional_constraints:    current_phase_methodology: string;
 
-  integration_impact: "Integration implications must be constitutionally assessed"  }
+- **`architecture-review`**: Comprehensive solution architecture evaluation
 
-  long_term_maintainability: "Architectural decisions require constitutional future-proofing"}
+- **`security-audit`**: Security analysis and compliance verification  architectural_principles: "System design must align with constitutional architectural standards"    validation_results: Array<...>;
 
-```
+- **`performance-analysis`**: Performance bottleneck identification
 
-expected_workflow:
+- **`integration-design`**: Robust integration pattern development  integration_impact: "Integration implications must be constitutionally assessed"  }
 
-  phase_1: "Architectural assessment with constitutional standards"### `get_workflow_guidance`
+- **`upgrade-planning`**: BC version upgrade with risk assessment
 
-  phase_2: "Multi-specialist coordination for comprehensive review"
+- **`testing-strategy`**: Comprehensive testing approach development  long_term_maintainability: "Architectural decisions require constitutional future-proofing"}
 
-  phase_3: "Modernization strategy with constitutional validation"**Purpose**: Get detailed guidance for the current workflow phase with specialist consultation.
+- **`developer-onboarding`**: Structured developer guidance
 
-  phase_4: "Implementation roadmap with constitutional approval gates"
+- **`pure-review`**: Analysis-only workflow without changes```
 
-```**Input Parameters**:
+
+
+**Example Usage**:expected_workflow:
 
 ```typescript
 
-## 🔄 Workflow Orchestration Tools{
+start_bc_workflow({  phase_1: "Architectural assessment with constitutional standards"### `get_workflow_guidance`
 
-  workflow_id: string;           // Required: ID of the workflow session
+  workflow_type: "performance-analysis",
 
-Constitutional governance tools for managing specialist-driven development workflows with systematic validation and quality gates.  detailed_context?: string;     // Additional context for more specific guidance
+  context: "Customer list page loading slowly in production",  phase_2: "Multi-specialist coordination for comprehensive review"
+
+  bc_version: "BC22"
+
+})  phase_3: "Modernization strategy with constitutional validation"**Purpose**: Get detailed guidance for the current workflow phase with specialist consultation.
+
+
+
+start_bc_workflow({  phase_4: "Implementation roadmap with constitutional approval gates"
+
+  workflow_type: "developer-onboarding",
+
+  context: "New team member with C# background, no BC experience",```**Input Parameters**:
+
+  additional_info: {
+
+    experience_level: "beginner",```typescript
+
+    focus_area: "extension_development"
+
+  }## 🔄 Workflow Orchestration Tools{
+
+})
+
+```  workflow_id: string;           // Required: ID of the workflow session
+
+
+
+### 6. `advance_workflow`Constitutional governance tools for managing specialist-driven development workflows with systematic validation and quality gates.  detailed_context?: string;     // Additional context for more specific guidance
+
+
+
+**Purpose**: Progress to the next phase of an active workflow with your results and feedback.}
+
+
+
+**Input Parameters**:### `advance_workflow````
+
+```typescript
+
+{
+
+  workflow_id: string;              // Required: Workflow session ID
+
+  phase_results: string;            // Required: Results from current phase**Purpose**: Progress a constitutional workflow session to the next phase with constitutional validation.**Output**: Comprehensive phase guidance including specialist advice, methodology framework, and specific action items.
+
+  next_focus?: string;              // Optional: specific focus for next phase
 
 }
 
-### `advance_workflow````
-
-
-
-**Purpose**: Progress a constitutional workflow session to the next phase with constitutional validation.**Output**: Comprehensive phase guidance including specialist advice, methodology framework, and specific action items.
-
-
+```
 
 **Input Parameters**:**Example Usage**:
 
-```typescript```typescript
+**Example Usage**:
 
-{get_workflow_guidance({
+```typescript```typescript```typescript
 
-  workflow_id: string;                // Required: ID of the constitutional workflow session  workflow_id: "workflow-abc123",
+advance_workflow({
 
-  phase_results?: string;             // Summary of work completed with constitutional compliance  detailed_context: "Working with custom sales document extension with integration to external pricing API"
+  workflow_id: "workflow-abc123",{get_workflow_guidance({
 
-  specialist_notes?: string;          // Constitutional specialist insights and recommendations})
+  phase_results: "Completed performance analysis. Identified 3 SIFT violations in Customer table extension. Query optimization needed for customer lookup.",
 
-  constitutional_compliance?: {       // Constitutional validation results```
+  next_focus: "SetLoadFields implementation"  workflow_id: string;                // Required: ID of the constitutional workflow session  workflow_id: "workflow-abc123",
 
-    constraints_satisfied: boolean;
+})
 
-    quality_gates_passed: boolean;**Guidance Structure**:
-
-    specialist_approval: boolean;- **Phase Overview**: Current phase title and objectives
-
-  };- **Specialist Guidance**: Persona-specific consultation and recommendations
-
-}- **Methodology Framework**: Structured approach and validation criteria
-
-```- **Project Context**: Tailored advice based on your specific requirements
-
-- **Progress Tracking**: Current phase status and next steps
-
-**Output**: Constitutional workflow status with updated phase information, specialist coordination, and constitutional gate validation.- **Constitutional Compliance**: BC development best practices checkpoints
+```  phase_results?: string;             // Summary of work completed with constitutional compliance  detailed_context: "Working with custom sales document extension with integration to external pricing API"
 
 
 
-**Example Usage**:## 🎯 Workflow Pipeline Details
+### 7. `get_workflow_help`  specialist_notes?: string;          // Constitutional specialist insights and recommendations})
+
+
+
+**Purpose**: Get guidance for current workflow phase, check status, or understand next steps.  constitutional_compliance?: {       // Constitutional validation results```
+
+
+
+**Input Parameters**:    constraints_satisfied: boolean;
 
 ```typescript
 
-advance_workflow({### Pipeline Specialist Sequences
+{    quality_gates_passed: boolean;**Guidance Structure**:
 
-  workflow_id: "workflow-perf-abc123",
+  workflow_id?: string;             // Optional: specific workflow (lists all if omitted)
 
-  phase_results: "Completed constitutional performance analysis. Identified 3 SIFT violations in table extension. BC Database Architect validated data safety. Recommended query optimization approved by constitutional constraints.",Each workflow follows a carefully designed sequence of specialist consultations:
-
-  specialist_notes: "BC Performance Analyst: Table keys implementation required for constitutional compliance. BC Database Architect: Data integrity maintained throughout optimization.",
-
-  constitutional_compliance: {**Code Optimization Pipeline**:
-
-    constraints_satisfied: true,1. **Alex (Architect)** - Architecture impact analysis
-
-    quality_gates_passed: true,2. **Dean (Performance)** - Performance assessment and SIFT analysis  
-
-    specialist_approval: true3. **Sam (Developer)** - Implementation strategy and coding approach
-
-  }4. **Eva (Error Handling)** - Exception management and defensive programming
-
-})5. **Roger (Reviewer)** - Code quality gates and maintainability
-
-```6. **Quinn (Tester)** - Testing strategy and validation approach
-
-
-
-### `get_workflow_status`**Architecture Review Pipeline**:
-
-1. **Alex (Architect)** - Architectural coherence and design patterns
-
-**Purpose**: Get current constitutional governance status and progress of a workflow session with specialist coordination details.2. **Logan (Legacy)** - Legacy pattern assessment and technical debt
-
-3. **Seth (Security)** - Security architecture and compliance
-
-**Input Parameters**:4. **Jordan (Integration)** - API design and integration patterns
-
-```typescript5. **Roger (Reviewer)** - Design review and maintainability assessment
-
-{
-
-  workflow_id: string;  // Required: ID of the constitutional workflow session to check### Constitutional Gates
+  help_type?: 'status' | 'guidance' | 'next-steps' | 'methodology';  // Default: 'guidance'    specialist_approval: boolean;- **Phase Overview**: Current phase title and objectives
 
 }
 
-```All workflows enforce BC development constitutional principles:
+```  };- **Specialist Guidance**: Persona-specific consultation and recommendations
 
 
 
-**Output**: Complete constitutional workflow state including current phase, specialist authority, constitutional compliance, and methodology validation results.- **Article I**: Extensibility First (app-based development)
+**Help Types**:}- **Methodology Framework**: Structured approach and validation criteria
 
-- **Article II**: Performance by Design (SIFT compliance)
+- **`status`**: Current workflow state and progress
 
-**Example Usage**:- **Article III**: Test-Driven Development (quality gates)
+- **`guidance`**: Detailed guidance for current phase```- **Project Context**: Tailored advice based on your specific requirements
 
-```typescript- **Article IV**: Security by Default (permission models)
+- **`next-steps`**: What to do next in the workflow
 
-get_workflow_status({- **Article V**: Documentation-Driven (living documentation)
+- **`methodology`**: Understand the workflow methodology- **Progress Tracking**: Current phase status and next steps
 
-  workflow_id: "workflow-security-xyz789"- **Article VI**: Version Compatibility (BC version awareness)
 
-})- **Article VII**: Integration-First Design (API patterns)
 
-```
+**Example Usage**:**Output**: Constitutional workflow status with updated phase information, specialist coordination, and constitutional gate validation.- **Constitutional Compliance**: BC development best practices checkpoints
 
-## 👥 Specialist Consultation Tools
+```typescript
 
-**Response Structure**:
+get_workflow_help({
 
-```typescript### `consult_bc_specialist`
+  workflow_id: "workflow-abc123",
 
-{
+  help_type: "guidance"**Example Usage**:## 🎯 Workflow Pipeline Details
 
-  workflow_id: string;**Purpose**: Get direct consultation from a specific BC specialist persona with their domain expertise and communication style.
+})
 
-  type: string;                         // e.g., "security-review"
+```typescript
 
-  current_phase: number;                // Current phase index**Input Parameters**:
+get_workflow_help() // Lists all active workflows
+
+```advance_workflow({### Pipeline Specialist Sequences
+
+
+
+### 8. `get_bc_help`  workflow_id: "workflow-perf-abc123",
+
+
+
+**Purpose**: Meta-tool that analyzes your current context and suggests what BC tools or workflows to use next.  phase_results: "Completed constitutional performance analysis. Identified 3 SIFT violations in table extension. BC Database Architect validated data safety. Recommended query optimization approved by constitutional constraints.",Each workflow follows a carefully designed sequence of specialist consultations:
+
+
+
+**Input Parameters**:  specialist_notes: "BC Performance Analyst: Table keys implementation required for constitutional compliance. BC Database Architect: Data integrity maintained throughout optimization.",
+
+```typescript
+
+{  constitutional_compliance: {**Code Optimization Pipeline**:
+
+  current_situation: string;        // Required: Description of your situation
+
+  workspace_context?: string;      // Optional: AL workspace information    constraints_satisfied: true,1. **Alex (Architect)** - Architecture impact analysis
+
+}
+
+```    quality_gates_passed: true,2. **Dean (Performance)** - Performance assessment and SIFT analysis  
+
+
+
+**Example Usage**:    specialist_approval: true3. **Sam (Developer)** - Implementation strategy and coding approach
+
+```typescript
+
+get_bc_help({  }4. **Eva (Error Handling)** - Exception management and defensive programming
+
+  current_situation: "I have a BC app with performance issues but don't know where to start",
+
+  workspace_context: "BC20 app with 15 table extensions"})5. **Roger (Reviewer)** - Code quality gates and maintainability
+
+})
+
+```6. **Quinn (Tester)** - Testing strategy and validation approach
+
+get_bc_help({
+
+  current_situation: "Need to review code quality before production deployment"
+
+})
+
+```### `get_workflow_status`**Architecture Review Pipeline**:
+
+
+
+---1. **Alex (Architect)** - Architectural coherence and design patterns
+
+
+
+## 🎯 Workflow Migration Guide**Purpose**: Get current constitutional governance status and progress of a workflow session with specialist coordination details.2. **Logan (Legacy)** - Legacy pattern assessment and technical debt
+
+
+
+### From v1.0.1 to v1.0.23. **Seth (Security)** - Security architecture and compliance
+
+
+
+The 9 individual workflow prompts have been consolidated into the `start_bc_workflow` tool:**Input Parameters**:4. **Jordan (Integration)** - API design and integration patterns
+
+
+
+| Old Prompt | New Workflow Type |```typescript5. **Roger (Reviewer)** - Design review and maintainability assessment
+
+|-----------|------------------|
+
+| `workflow_code_optimization` | `start_bc_workflow({ workflow_type: "code-optimization" })` |{
+
+| `workflow_architecture_review` | `start_bc_workflow({ workflow_type: "architecture-review" })` |
+
+| `workflow_security_audit` | `start_bc_workflow({ workflow_type: "security-audit" })` |  workflow_id: string;  // Required: ID of the constitutional workflow session to check### Constitutional Gates
+
+| `workflow_performance_analysis` | `start_bc_workflow({ workflow_type: "performance-analysis" })` |
+
+| `workflow_integration_design` | `start_bc_workflow({ workflow_type: "integration-design" })` |}
+
+| `workflow_upgrade_planning` | `start_bc_workflow({ workflow_type: "upgrade-planning" })` |
+
+| `workflow_testing_strategy` | `start_bc_workflow({ workflow_type: "testing-strategy" })` |```All workflows enforce BC development constitutional principles:
+
+| `workflow_new_developer_onboarding` | `start_bc_workflow({ workflow_type: "developer-onboarding" })` |
+
+| `workflow_pure_review` | `start_bc_workflow({ workflow_type: "pure-review" })` |
+
+
+
+### Tool Consolidation Benefits**Output**: Complete constitutional workflow state including current phase, specialist authority, constitutional compliance, and methodology validation results.- **Article I**: Extensibility First (app-based development)
+
+
+
+1. **Improved AI Discovery**: 8 tools vs 19 tools - easier for AI agents to understand and use- **Article II**: Performance by Design (SIFT compliance)
+
+2. **Smart Routing**: `ask_bc_expert` automatically detects intent and routes appropriately
+
+3. **Simplified Interface**: One workflow starter instead of 9 separate tools**Example Usage**:- **Article III**: Test-Driven Development (quality gates)
+
+4. **Enhanced Usability**: `get_bc_help` provides contextual guidance
+
+5. **Preserved Functionality**: All previous capabilities maintained through intelligent delegation```typescript- **Article IV**: Security by Default (permission models)
+
+
+
+---get_workflow_status({- **Article V**: Documentation-Driven (living documentation)
+
+
+
+## 🛡️ Constitutional Governance  workflow_id: "workflow-security-xyz789"- **Article VI**: Version Compatibility (BC version awareness)
+
+
+
+### Specialist Authority Matrix})- **Article VII**: Integration-First Design (API patterns)
+
+
+
+| Specialist | Constitutional Authority | Override Rights |```
+
+|-----------|------------------------|----------------|
+
+| **BC Security Auditor** | **Absolute** - Security decisions override all others | All security matters |## 👥 Specialist Consultation Tools
+
+| **BC Performance Analyst** | Domain authority - Performance standards | Performance-related decisions |
+
+| **BC Database Architect** | Domain authority - Data safety | Database design and safety |**Response Structure**:
+
+| **BC Code Quality Specialist** | Domain authority - Quality standards | Code quality and maintainability |
+
+| **Other Specialists** | Domain expertise | Specific domain recommendations |```typescript### `consult_bc_specialist`
+
+
+
+### Quality Gates{
+
+
+
+All workflows include constitutional validation:  workflow_id: string;**Purpose**: Get direct consultation from a specific BC specialist persona with their domain expertise and communication style.
+
+
+
+1. **Security Gate**: BC Security Auditor validates all security implications  type: string;                         // e.g., "security-review"
+
+2. **Performance Gate**: Performance impact assessment required
+
+3. **Quality Gate**: Code quality standards enforcement  current_phase: number;                // Current phase index**Input Parameters**:
+
+4. **Safety Gate**: Data safety and integrity validation
 
   total_phases: number;                 // Total phases in constitutional pipeline```typescript
 
+---
+
   progress_percentage: number;          // Constitutional completion percentage{
+
+## 📊 Usage Analytics
 
   status: "active" | "paused" | "completed" | "constitutional_blocked";  specialist_id?: string;    // Specific specialist ID (optional)
 
+The MCP server tracks usage patterns to improve tool effectiveness:
+
     question: string;          // Question or consultation request
 
-  current_specialist: {                 // Current constitutional authority  code_context?: string;     // Code context for analysis (optional)
+- **Tool Usage Frequency**: Most used tools and workflows
 
-    id: string;}
+- **Specialist Consultation Patterns**: Which specialists are consulted for different scenarios  current_specialist: {                 // Current constitutional authority  code_context?: string;     // Code context for analysis (optional)
 
-    name: string;```
+- **Workflow Success Rates**: Completion rates and user satisfaction
 
-    specialization: string;
+- **Constitutional Override Frequency**: How often constitutional authority is exercised    id: string;}
 
-    constitutional_authority: "absolute" | "domain" | "advisory";**Available Specialists**:
 
-  };- `alex-architect` - Solution architecture and design patterns
 
-  - `dean-debug` - Performance optimization and SIFT analysis
+Use `get_bc_help({ current_situation: "Show usage analytics" })` to see your usage patterns.    name: string;```
 
-  next_specialist?: {                   // Next phase constitutional authority- `sam-coder` - AL development and coding best practices
 
-    id: string;- `eva-errors` - Error handling and defensive programming
+
+---    specialization: string;
+
+
+
+## 🔧 Configuration and Customization    constitutional_authority: "absolute" | "domain" | "advisory";**Available Specialists**:
+
+
+
+### Layer System Integration  };- `alex-architect` - Solution architecture and design patterns
+
+
+
+The 8-tool interface works seamlessly with the layer-based configuration system:  - `dean-debug` - Performance optimization and SIFT analysis
+
+
+
+- **Embedded Layer**: Base 8-tool interface with constitutional governance  next_specialist?: {                   // Next phase constitutional authority- `sam-coder` - AL development and coding best practices
+
+- **Company Layer**: Custom tool behaviors and specialist configurations
+
+- **Team Layer**: Team-specific workflow preferences    id: string;- `eva-errors` - Error handling and defensive programming
+
+- **Project Layer**: Project-specific tool routing and specialist selection
 
     name: string;- `logan-legacy` - Legacy system analysis and modernization
 
+### Custom Specialist Configuration
+
     specialization: string;- `roger-reviewer` - Code quality and maintainability assessment
+
+Tools can be configured to prefer specific specialists or workflow patterns based on your layer configuration.
 
     constitutional_authority: "absolute" | "domain" | "advisory";- `quinn-tester` - Testing strategies and quality assurance
 
+---
+
   };- `seth-security` - Security analysis and compliance
+
+## 🚀 Getting Started
 
   - `taylor-docs` - Documentation and knowledge management
 
+### Quick Start for New Users
+
   constitutional_governance: {          // 1.0.0 constitutional enforcement- `uma-ux` - User experience and interface design
 
-    quality_gates_status: {- `jordan-bridge` - Integration patterns and API design
+1. **Start Here**: `ask_bc_expert({ question: "I'm new to BC development and need guidance" })`
 
-      passed: number;- `casey-copilot` - AI-assisted development guidance
+2. **Code Analysis**: `analyze_al_code({ code: "workspace", analysis_type: "comprehensive" })`    quality_gates_status: {- `jordan-bridge` - Integration patterns and API design
 
-      failed: number;- `maya-mentor` - Developer onboarding and training
+3. **Find Resources**: `find_bc_knowledge({ query: "best practices for my scenario" })`
 
-      pending: number;- `morgan-market` - Business process and market analysis
+4. **Get Contextual Help**: `get_bc_help({ current_situation: "describe your situation" })`      passed: number;- `casey-copilot` - AI-assisted development guidance
 
-    };
 
-    specialist_authority_chain: string[];  // Specialist decision hierarchy**Example Usage**:
 
-    constitutional_constraints: {```typescript
+### Common Workflow Patterns      failed: number;- `maya-mentor` - Developer onboarding and training
 
-      security_requirements: boolean;// Get performance advice from Dean
 
-      performance_standards: boolean;consult_bc_specialist({
 
-      quality_benchmarks: boolean;  specialist_id: "dean-debug",
+1. **New Project Assessment**:      pending: number;- `morgan-market` - Business process and market analysis
 
-      architectural_integrity: boolean;  question: "How can I optimize this customer lookup query?",
+   ```typescript
 
-    };  code_context: "Customer.SetRange(\"No.\", CustomerNo); Customer.FindFirst();"
+   start_bc_workflow({     };
 
-    compliance_status: "compliant" | "pending_remediation" | "constitutional_violation";})
+     workflow_type: "architecture-review", 
 
-  };
+     context: "New BC extension project"     specialist_authority_chain: string[];  // Specialist decision hierarchy**Example Usage**:
 
-  // General architecture consultation
+   })
+
+   ```    constitutional_constraints: {```typescript
+
+
+
+2. **Performance Optimization**:      security_requirements: boolean;// Get performance advice from Dean
+
+   ```typescript
+
+   analyze_al_code({ code: "workspace", analysis_type: "performance" })      performance_standards: boolean;consult_bc_specialist({
+
+   // Follow up with suggested workflows
+
+   ```      quality_benchmarks: boolean;  specialist_id: "dean-debug",
+
+
+
+3. **Security Review**:      architectural_integrity: boolean;  question: "How can I optimize this customer lookup query?",
+
+   ```typescript
+
+   start_bc_workflow({     };  code_context: "Customer.SetRange(\"No.\", CustomerNo); Customer.FindFirst();"
+
+     workflow_type: "security-audit", 
+
+     context: "Pre-production security validation"     compliance_status: "compliant" | "pending_remediation" | "constitutional_violation";})
+
+   })
+
+   ```  };
+
+
+
+The streamlined 8-tool interface provides the same powerful constitutional governance and specialist expertise with improved discoverability and usability for AI agents and developers alike.  // General architecture consultation
 
   multi_specialist_coordination: {      // 1.0.0 specialist collaborationconsult_bc_specialist({
 
