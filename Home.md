@@ -1,12 +1,52 @@
-# Business Central Knowledge Base MCP Server
+# Business Central Knowledge Base MCP Server v1.0.0
 
-Welcome to the comprehensive documentation for the BC Knowledge Base MCP Server - your intelligent assistant for Business Central development, optimization, and best practices.
+[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bckb-mcp-server%22%5D%7D)
+
+**🎉 Welcome to v1.0.0!** Transform your Business Central development with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
+
+## 🚀 **NEW in v1.0.0: Workflow Orchestration**
+
+Experience revolutionary **persona-driven development workflows** that guide you through systematic BC development challenges:
+
+### 🎯 **9 Discoverable Workflows**
+- **`workflow_code_optimization`** - Systematic performance optimization
+- **`workflow_architecture_review`** - Comprehensive solution evaluation  
+- **`workflow_security_audit`** - Security analysis and compliance
+- **`workflow_performance_analysis`** - Bottleneck identification
+- **`workflow_integration_design`** - Robust integration patterns
+- **`workflow_upgrade_planning`** - BC version upgrade guidance
+- **`workflow_testing_strategy`** - Testing approach development
+- **`workflow_new_developer_onboarding`** - Structured training
+- **`workflow_pure_review`** - Analysis-only workflows
+
+### 👥 **14 AI Specialists** 
+Expert personas guide you through each phase with domain-specific consultation:
+- **Alex (Architect)** - Solution design & patterns
+- **Dean (Performance)** - SIFT analysis & optimization
+- **Sam (Developer)** - AL coding & best practices
+- **Eva (Errors)** - Exception handling & defensive programming
+- **And 10 more specialists** covering every BC domain
+
+### 🏛️ **Constitutional Gates**
+Ensure BC development excellence with built-in compliance for:
+- **Extensibility First** - App-based development
+- **Performance by Design** - SIFT principles
+- **Test-Driven Development** - Quality gates
+- **Security by Default** - Permission models
+- **Documentation-Driven** - Living documentation
 
 ## 🚀 Quick Navigation
 
+### 🎯 **Workflow Orchestration (NEW v1.0.0)**
+- **[Quick Start](Quick-Start)** - Experience workflows in your first 10 minutes
+- **[MCP Tools Reference](MCP-Tools-Reference)** - Complete workflow tools and prompts guide
+- **[Specialists System](Specialists-System)** - Meet your 14 AI development experts
+- **[Methodology Framework](Methodology-Framework)** - Structured development workflows
+- **[Common Scenarios](Common-Scenarios)** - Real workflow usage examples
+- **[Best Practices](Best-Practices)** - Maximizing workflow effectiveness
+
 ### Getting Started
 - **[Installation Guide](Installation-Guide)** - Get up and running in minutes
-- **[Quick Start](Quick-Start)** - Your first 10 minutes with the MCP server
 - **[Basic Configuration](Basic-Configuration)** - Essential setup for immediate productivity
 
 ### Core Features
@@ -45,33 +85,89 @@ Welcome to the comprehensive documentation for the BC Knowledge Base MCP Server 
 - **[Architecture Deep Dive](Architecture-Deep-Dive)** - Internal system design
 - **[Testing Guide](Testing-Guide)** - Testing your customizations
 
-## 🎯 What is the BC Knowledge Base MCP Server?
+## 🎯 What is the BC Knowledge Base MCP Server v1.0.0?
 
-The BC Knowledge Base MCP Server is a sophisticated **Model Context Protocol** implementation that provides AI-powered assistance for Business Central development. It features:
+The BC Knowledge Base MCP Server is a revolutionary **Model Context Protocol** implementation that transforms Business Central development through **persona-driven workflow orchestration**. Version 1.0.0 delivers:
 
-- **🧠 Comprehensive BC Knowledge**: Many atomic topics across different domains
-- **🔄 Layered Architecture**: Progressive override system from embedded defaults to project-specific customizations
-- **🤖 AI Specialists**: Domain-focused personas for targeted assistance
-- **📋 Systematic Methodologies**: Step-by-step workflows for optimization and analysis
-- **📊 Version Awareness**: BC version-compatible knowledge and patterns
-- **⚙️ Zero Configuration**: Works immediately with intelligent defaults
+### 🔄 **Workflow Orchestration Engine**
+- **9 Structured Workflows**: From code optimization to developer onboarding
+- **Persona-Driven Phases**: 14 AI specialists guide each development stage
+- **Constitutional Gates**: Automated BC best practices enforcement
+- **Progress Tracking**: Session management with methodology validation
+- **Client-Agnostic**: Works in Claude, VS Code, Cursor, and any MCP client
 
-## 🏢 Who Should Use This?
+### 🧠 **Intelligent Knowledge System**
+- **109+ BC Topics**: Comprehensive coverage across 24 domains
+- **Layered Architecture**: Embedded → Company → Team → Project overrides
+- **Version Awareness**: BC version-compatible knowledge and patterns
+- **Semantic Search**: AI-powered knowledge discovery
 
-- **BC Developers** seeking optimization guidance and best practices
-- **Solution Architects** planning BC implementations and upgrades
-- **Performance Engineers** analyzing and optimizing BC systems
-- **Development Teams** standardizing practices and knowledge sharing
-- **Consultants** providing expert BC guidance to clients
-- **ISVs** building BC applications with proven patterns
+### 👥 **Specialist Consultation**
+- **14 Domain Experts**: Each with unique expertise and consultation styles
+- **Contextual Guidance**: Specialists provide targeted advice for your specific challenges
+- **Collaborative Workflows**: Multi-specialist coordination in complex scenarios
 
-## 🌟 Key Benefits
+### 📋 **Methodology Integration**
+- **Systematic Approaches**: Step-by-step workflows with validation checkpoints
+- **Quality Assurance**: Built-in methodology compliance and completeness checking
+- **Flexible Frameworks**: Adaptable to different development scenarios
 
-- **Instant Expertise**: Access to curated BC knowledge and patterns
-- **Contextual Guidance**: AI assistance aware of your BC version and constraints
-- **Team Alignment**: Shared knowledge base and methodologies
-- **Continuous Learning**: Knowledge that evolves with BC platform updates
-- **Flexible Integration**: Works with your existing development workflow
+### ⚙️ **Zero Configuration Experience**
+- **Instant Setup**: Works immediately with embedded knowledge
+- **One-Click Install**: Direct installation in VS Code and other clients
+- **Progressive Enhancement**: Add customizations as you grow
+
+## 🏢 Who Benefits from Workflow Orchestration?
+
+### **Individual Developers**
+- **Structured Guidance**: Step-by-step workflows prevent missed steps
+- **Expert Consultation**: Access to 14 specialists without waiting for meetings
+- **Skill Development**: Learn BC best practices through guided workflows
+- **Quality Assurance**: Constitutional gates ensure professional-grade code
+
+### **Development Teams**
+- **Standardized Processes**: Consistent approach across all team members
+- **Knowledge Sharing**: Workflows capture and distribute team expertise
+- **Onboarding**: New developers follow proven workflows from day one
+- **Quality Gates**: Team-wide enforcement of BC development principles
+
+### **Solution Architects**
+- **Architecture Reviews**: Systematic evaluation workflows for solutions
+- **Design Validation**: Constitutional gates ensure extensibility and performance
+- **Pattern Guidance**: Proven integration and design patterns
+- **Risk Assessment**: Structured upgrade planning and security audits
+
+### **Consultants & ISVs**
+- **Client Delivery**: Demonstrate systematic, professional approaches
+- **Knowledge Transfer**: Document and share methodologies with clients
+- **Quality Differentiation**: Constitutional compliance sets you apart
+- **Scalable Expertise**: Deliver consistent quality across multiple projects
+
+## 🌟 Key Benefits of v1.0.0
+
+### **🎯 Systematic Excellence**
+- **Proven Workflows**: Battle-tested development processes
+- **Quality Gates**: Automated BC best practices enforcement
+- **Methodology Compliance**: Built-in validation and completeness checking
+- **Progressive Guidance**: From beginner to expert-level workflows
+
+### **👥 Expert Collaboration** 
+- **14 Domain Specialists**: Instant access to expert consultation
+- **Contextual Advice**: Guidance tailored to your specific challenges
+- **Multi-Phase Coordination**: Specialists work together across workflow phases
+- **Communication Styles**: Each specialist has unique consultation approaches
+
+### **🔄 Intelligent Automation**
+- **Discoverable Workflows**: MCP Prompts make workflows instantly accessible
+- **Session Management**: Track progress across complex, multi-day workflows
+- **Constitutional Gates**: Automated compliance with BC development principles
+- **Progress Validation**: Methodology completion checking at each phase
+
+### **🌐 Universal Compatibility**
+- **Client-Agnostic**: Works in Claude, VS Code, Cursor, and any MCP client
+- **Zero Configuration**: Immediate productivity with embedded knowledge
+- **Extensible**: Add company-specific workflows and specialists
+- **Future-Proof**: Built on open MCP protocol standards
 
 ## 📚 Related Resources
 

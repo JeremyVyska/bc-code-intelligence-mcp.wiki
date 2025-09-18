@@ -68,7 +68,123 @@ Ask: "Start a systematic performance analysis of my BC code"
 
 The system will guide you through proven methodologies with step-by-step instructions.
 
-## 🛠️ Essential MCP Tools
+## � **NEW in v1.0.0: Workflow Orchestration**
+
+**Experience revolutionary workflow orchestration in just 5 minutes!**
+
+### ⚡ Instant Workflow Discovery
+
+In any MCP-compatible client, workflows appear automatically as **discoverable prompts**:
+
+```
+# Your client will show these workflow prompts:
+- workflow_code_optimization
+- workflow_architecture_review  
+- workflow_security_audit
+- workflow_performance_analysis
+- workflow_integration_design
+- workflow_upgrade_planning
+- workflow_testing_strategy
+- workflow_new_developer_onboarding
+- workflow_pure_review
+```
+
+### 🚀 Start Your First Workflow (2 minutes)
+
+**Try a Code Optimization Workflow:**
+
+1. **Discover Workflow**: Look for `workflow_code_optimization` in your prompts
+2. **Initiate**: Click or type the workflow prompt
+3. **Provide Context**: 
+   ```
+   code_location: "src/CustomerExtension.al"
+   bc_version: "23.1"
+   ```
+
+**Example Result**: 
+```
+# Code Optimization - Alex (Architect)
+
+Welcome to the systematic BC code optimization workflow. I'm Alex, your solution architect guide.
+
+## Architecture Analysis Phase
+Let's start by analyzing the architectural impact of your CustomerExtension.al file...
+
+### Current Context
+- Code: src/CustomerExtension.al  
+- BC Version: 23.1
+- Workflow: Code Optimization Pipeline
+
+### Next Steps
+1. Review extension architecture for SIFT compliance
+2. Analyze table relationships and data flow
+3. Identify performance optimization opportunities
+
+Would you like me to proceed with the architectural analysis?
+```
+
+### 👥 Meet Your AI Specialists (1 minute)
+
+Each workflow involves **multiple specialist consultations**:
+
+```
+Ask: "Get specialist roster"
+```
+
+**Meet the Team:**
+- **Alex (Architect)** - Solution design & patterns
+- **Dean (Performance)** - SIFT analysis & optimization  
+- **Sam (Developer)** - AL coding & implementation
+- **Eva (Errors)** - Exception handling & testing
+- **Roger (Reviewer)** - Code quality & maintainability
+- **Seth (Security)** - Security analysis & compliance
+- **Quinn (Tester)** - Testing strategies & validation
+- **And 7 more specialists** covering every BC domain!
+
+### 📊 Track Workflow Progress (1 minute)
+
+**Check Your Workflow Status:**
+```
+Ask: "Get workflow status for workflow-abc123"
+```
+
+**Example Response:**
+```json
+{
+  "workflow_id": "workflow-abc123",
+  "type": "code-optimization", 
+  "current_phase": 2,
+  "total_phases": 6,
+  "progress_percentage": 33,
+  "current_specialist": "Dean (Performance)",
+  "next_specialist": "Sam (Developer)",
+  "constitutional_gates": {
+    "extensibility_compliance": true,
+    "performance_consideration": false,  // ← Still working on this
+    "test_coverage_planned": false
+  }
+}
+```
+
+### ⚡ Advance Through Phases (1 minute)
+
+**Complete a Phase and Move Forward:**
+```
+Ask: "Advance workflow workflow-abc123"
+```
+
+**With Phase Results:**
+```
+advance_workflow({
+  workflow_id: "workflow-abc123",
+  phase_results: "Identified 3 SIFT violations. Customer lookup needs table keys. Recommended SetLoadFields optimization.",
+  specialist_notes: "Consider implementing SIFT compliance in next phase"
+})
+```
+
+The workflow automatically moves to the next specialist with context preserved!
+
+## �🛠️ Essential MCP Tools
 
 ### Knowledge Discovery Tools
 
@@ -115,6 +231,62 @@ analyze_code_patterns(
   code_snippet="codeunit 50100 ProcessingEngine...",
   analysis_type="architecture"
 )
+```
+
+### 🔄 **NEW: Workflow Orchestration Tools**
+
+#### **MCP Prompts (Workflow Discovery)**
+The easiest way to start workflows - they appear automatically in your client:
+
+```
+# Start workflows directly through prompts:
+workflow_code_optimization({
+  code_location: "src/MyExtension.al",
+  bc_version: "23.1"
+})
+
+workflow_architecture_review({
+  scope: "Complete sales module review"
+})
+
+workflow_security_audit({
+  audit_scope: "Permission sets and data access"
+})
+```
+
+#### `advance_workflow`
+Progress your workflow to the next specialist phase:
+
+```
+# Complete current phase and advance
+advance_workflow({
+  workflow_id: "workflow-abc123",
+  phase_results: "Completed performance analysis. Found 3 optimization opportunities.",
+  specialist_notes: "Recommend focusing on query optimization first"
+})
+```
+
+#### `get_workflow_status`
+Check workflow progress and current specialist:
+
+```
+# Get complete workflow state
+get_workflow_status({
+  workflow_id: "workflow-abc123"
+})
+
+# Response shows current phase, specialist, progress %, constitutional gates
+```
+
+#### `get_workflow_guidance`
+Get detailed guidance for your current workflow phase:
+
+```
+# Get specialist guidance for current phase
+get_workflow_guidance({
+  workflow_id: "workflow-abc123",
+  detailed_context: "Working on Customer table extension with external API integration"
+})
 ```
 
 ### Methodology Tools
@@ -315,15 +487,89 @@ Reference your company's BC knowledge:
 }
 ```
 
+## 🎯 **Common Workflow Scenarios**
+
+### **Scenario 1: Code Optimization** ⚡
+**When**: Your BC code is running slowly
+**Workflow**: `workflow_code_optimization`
+**Specialists**: Alex → Dean → Sam → Eva → Roger
+**Outcome**: Optimized code with SIFT compliance
+
+```
+1. workflow_code_optimization({ code_location: "src/SlowReport.al" })
+2. Alex analyzes architecture impact
+3. Dean identifies SIFT violations  
+4. Sam recommends coding improvements
+5. Eva adds error handling
+6. Roger validates maintainability
+```
+
+### **Scenario 2: New Developer Onboarding** 👨‍💻
+**When**: New team member joins BC development
+**Workflow**: `workflow_new_developer_onboarding`
+**Specialists**: Maya → Alex → Sam → Quinn
+**Outcome**: Structured learning path with BC best practices
+
+```
+workflow_new_developer_onboarding({
+  experience_level: "intermediate",
+  focus_area: "development"
+})
+```
+
+### **Scenario 3: Pre-Production Review** 🔍
+**When**: Need comprehensive solution analysis before deployment
+**Workflow**: `workflow_pure_review`
+**Specialists**: All specialists (review-only mode)
+**Outcome**: Complete assessment without code changes
+
+```
+workflow_pure_review({
+  review_target: "Complete sales module",
+  review_depth: "comprehensive"
+})
+```
+
+### **Scenario 4: Security Compliance** 🔒
+**When**: Preparing for security audit or compliance review
+**Workflow**: `workflow_security_audit`
+**Specialists**: Seth → Alex → Sam → Quinn
+**Outcome**: Security-compliant solution with documentation
+
+```
+workflow_security_audit({
+  audit_scope: "Permission sets, data access, API security"
+})
+```
+
+### **Scenario 5: BC Version Upgrade** 🚀
+**When**: Planning migration to newer BC version
+**Workflow**: `workflow_upgrade_planning`
+**Specialists**: Logan → Alex → Dean → Seth
+**Outcome**: Risk-assessed upgrade plan with migration strategy
+
+```
+workflow_upgrade_planning({
+  current_version: "20.4",
+  target_version: "23.1"
+})
+```
+
 ## 🔗 What's Next?
 
-Now that you're familiar with the basics:
+**Master Workflow Orchestration:**
 
-1. **[MCP Tools Reference](MCP-Tools-Reference)** - Master all available tools
-2. **[Knowledge System](Knowledge-System)** - Understand the knowledge domains
-3. **[Configuration Layers](Configuration-Layers)** - Customize for your environment
-4. **[Specialists System](Specialists-System)** - Use AI personas effectively
-5. **[Methodology Framework](Methodology-Framework)** - Master systematic workflows
+1. **[Specialists System](Specialists-System)** - Meet all 14 specialists and their expertise
+2. **[Methodology Framework](Methodology-Framework)** - Understand constitutional gates and validation
+3. **[Common Scenarios](Common-Scenarios)** - Explore real-world workflow examples
+4. **[Best Practices](Best-Practices)** - Maximize workflow effectiveness
+
+**Explore Advanced Features:**
+
+5. **[MCP Tools Reference](MCP-Tools-Reference)** - Master all available tools and prompts
+6. **[Knowledge System](Knowledge-System)** - Understand the BC knowledge domains
+7. **[Configuration Layers](Configuration-Layers)** - Customize for your environment
+8. **[Architecture Deep Dive](Architecture-Deep-Dive)** - Understand the workflow orchestration engine
 
 ## 📞 Getting Help
 

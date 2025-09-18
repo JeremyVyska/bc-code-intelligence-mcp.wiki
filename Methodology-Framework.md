@@ -1,41 +1,76 @@
 # Methodology Framework
 
-Understand the systematic AI-driven optimization framework that transforms complex BC development challenges into structured, step-by-step processes with intelligent guidance and validation.
+Understand the systematic AI-driven optimization framework that transforms complex BC development challenges into structured, step-by-step processes with intelligent specialist guidance, workflow orchestration, and constitutional validation.
 
 ## 🎯 Framework Overview
 
 ### What Is the Methodology Framework?
-The Methodology Framework is the systematic optimization engine of the BC Knowledge Base MCP Server. It provides structured, AI-guided workflows that break down complex BC optimization challenges into manageable phases with:
+The Methodology Framework is the systematic optimization engine of the BC Knowledge Base MCP Server. It provides structured, AI-guided workflows that break down complex BC optimization challenges into manageable phases with specialist-driven execution and constitutional constraints:
 
-- **Systematic Approach**: Proven methodologies for comprehensive problem-solving
-- **AI Guidance**: Intelligent workflow navigation and expert decision support
-- **Quality Assurance**: Built-in validation checkpoints and completeness verification
-- **Knowledge Integration**: Seamless access to relevant BC knowledge at every step
-- **Progress Tracking**: Clear milestones and completion criteria
-- **Adaptive Learning**: Continuous improvement based on outcomes and feedback
+- **Workflow Orchestration**: Integration with 9 specialized workflow pipelines for domain-specific optimization
+- **Specialist Coordination**: Automatic specialist selection and multi-persona collaboration across methodology phases
+- **Constitutional Validation**: Built-in quality gates enforced by specialist constitutional constraints
+- **Systematic Approach**: Proven methodologies for comprehensive problem-solving with AI guidance
+- **Knowledge Integration**: Seamless access to relevant BC knowledge at every step, filtered by active specialists
+- **Progress Tracking**: Clear milestones and completion criteria with specialist-validated checkpoints
+- **Adaptive Learning**: Continuous improvement based on outcomes, feedback, and specialist collaboration patterns
+
+### Workflow-Methodology Integration
+Version 1.0.0 introduces deep integration between workflow orchestration and systematic methodologies:
+
+```yaml
+workflow_methodology_integration:
+  specialist_driven_phases:
+    description: "Each methodology phase activates appropriate specialists"
+    example: "Performance methodology → BC Performance Analyst + supporting specialists"
+    
+  constitutional_gates:
+    description: "Specialist constitutional constraints enforce quality gates"
+    implementation: "Security Auditor blocks progression without security validation"
+    
+  multi_specialist_coordination:
+    description: "Complex phases coordinate multiple specialists automatically"
+    pattern: "Analysis Phase → Lead specialist + domain experts + validation specialists"
+    
+  pipeline_methodology_mapping:
+    description: "Workflow pipelines correspond to methodology domains"
+    mapping:
+      - "analyze-performance → Performance Optimization Methodology"
+      - "review-architecture → Architecture Assessment Methodology" 
+      - "conduct-security-review → Security Audit Methodology"
+      - "optimize-data → Data Architecture Methodology"
+```
 
 ### Core Principles
 ```yaml
 methodology_principles:
+  specialist_driven_execution:
+    description: "Each methodology phase executed by domain expert specialists"
+    implementation: "Automatic specialist activation based on methodology phase and context"
+    
+  constitutional_enforcement:
+    description: "Specialist constraints ensure quality and prevent shortcuts"
+    implementation: "Built-in validation gates enforced by specialist constitutional rules"
+    
   systematic_thoroughness:
-    description: "Ensure no critical aspects are overlooked"
-    implementation: "Comprehensive phase checklists and validation gates"
+    description: "Ensure no critical aspects are overlooked through specialist expertise"
+    implementation: "Comprehensive phase checklists and specialist-validated completion criteria"
     
   knowledge_driven:
-    description: "Every step informed by BC expertise and best practices"
-    implementation: "Integrated knowledge recommendations and cross-references"
+    description: "Every step informed by BC expertise filtered through specialist domain focus"
+    implementation: "Integrated knowledge recommendations tailored to active specialist context"
     
   context_aware:
-    description: "Adapt to specific organizational and technical constraints"
-    implementation: "Dynamic workflow adjustment based on environment"
+    description: "Adapt to specific organizational and technical constraints via layer-based specialist configuration"
+    implementation: "Dynamic workflow adjustment based on environment and specialist customization"
     
   measurable_outcomes:
-    description: "Clear success criteria and progress measurement"
-    implementation: "Quantifiable goals and validation frameworks"
+    description: "Clear success criteria validated by appropriate domain specialists"
+    implementation: "Quantifiable goals with specialist-specific validation frameworks"
     
   continuous_improvement:
-    description: "Learn from each methodology execution"
-    implementation: "Feedback loops and process optimization"
+    description: "Learn from each methodology execution and specialist collaboration"
+    implementation: "Feedback loops, specialist performance tracking, and process optimization"
 ```
 
 ## 🏗️ Framework Architecture
@@ -43,26 +78,45 @@ methodology_principles:
 ### Core Components
 ```yaml
 framework_architecture:
+  workflow_orchestration:
+    description: "1.0.0 workflow pipeline integration and specialist coordination"
+    responsibilities:
+      - "Pipeline-methodology mapping and execution"
+      - "Specialist activation and deactivation"
+      - "Multi-specialist coordination across phases"
+      - "Constitutional constraint enforcement"
+      
+  persona_registry:
+    description: "Specialist management and activation system"
+    responsibilities:
+      - "14 specialist persona definitions and capabilities"
+      - "Layer-based specialist configuration and overrides"
+      - "Specialist context and constraint management"
+      - "Constitutional rule enforcement"
+      
   methodology_engine:
     description: "Core workflow execution and management system"
     responsibilities:
-      - "Phase progression and validation"
+      - "Phase progression with specialist validation"
       - "Context-aware workflow adaptation"
-      - "Quality gate enforcement"
-      - "Progress tracking and reporting"
+      - "Constitutional quality gate enforcement"
+      - "Progress tracking and specialist-validated reporting"
       
   knowledge_integration:
-    description: "Seamless access to BC knowledge base"
+    description: "Specialist-filtered access to BC knowledge base"
     responsibilities:
-      - "Contextual knowledge recommendations"
-      - "Cross-reference management"
-      - "Expert guidance integration"
-      - "Best practice application"
+      - "Domain-specific knowledge recommendations through active specialists"
+      - "Specialist-curated cross-reference management"
+      - "Expert guidance integration via specialist expertise"
+      - "Constitutional constraint-aware best practice application"
       
-  ai_guidance_system:
-    description: "Intelligent workflow navigation and decision support"
+  constitutional_validation:
+    description: "Specialist constraint enforcement and quality assurance"
     responsibilities:
-      - "Smart next-step recommendations"
+      - "Phase completion validation through specialist constitutional rules"
+      - "Quality gate enforcement by domain experts"
+      - "Cross-specialist conflict resolution"
+      - "Constitutional compliance verification"
       - "Risk assessment and mitigation"
       - "Optimization opportunity identification"
       - "Expert consultation facilitation"
@@ -76,26 +130,80 @@ framework_architecture:
       - "Outcome measurement"
 ```
 
-### Methodology Lifecycle
+### Methodology Lifecycle with Specialist Integration
+
 ```mermaid
 graph TD
     A[Methodology Request] --> B[Context Analysis]
-    B --> C[Methodology Selection]
-    C --> D[Workflow Initialization]
-    D --> E[Phase Execution]
-    E --> F{Quality Gate}
-    F -->|Pass| G[Next Phase]
-    F -->|Fail| H[Remediation]
-    H --> E
-    G --> I{Final Phase?}
-    I -->|No| E
-    I -->|Yes| J[Completion Validation]
-    J --> K[Results Documentation]
-    K --> L[Learning Integration]
-    L --> M[Methodology Complete]
+    B --> C[Specialist Selection & Activation]
+    C --> D[Methodology Selection]
+    D --> E[Workflow Pipeline Initialization]
+    E --> F[Phase Execution with Active Specialist]
+    F --> G{Constitutional Quality Gate}
+    G -->|Pass| H[Specialist Validation]
+    G -->|Fail| I[Constitutional Remediation]
+    I --> F
+    H --> J{Multi-Specialist Phase?}
+    J -->|Yes| K[Coordinate Additional Specialists]
+    J -->|No| L[Continue Current Specialist]
+    K --> L
+    L --> M{Final Phase?}
+    M -->|No| N[Phase Transition & Specialist Handoff]
+    N --> F
+    M -->|Yes| O[Multi-Specialist Completion Validation]
+    O --> P[Constitutional Compliance Verification]
+    P --> Q[Results Documentation with Specialist Insights]
+    Q --> R[Specialist Performance & Learning Integration]
+    R --> S[Methodology Complete]
+```
+
+### 1.0.0 Integration Points
+
+```yaml
+integration_points:
+  workflow_activation:
+    trigger: "MCP prompt execution (e.g., 'Analyze Performance')"
+    process: 
+      - "Pipeline selection based on prompt"
+      - "Primary specialist activation"
+      - "Methodology initialization with specialist context"
+      
+  specialist_coordination:
+    single_specialist_phases:
+      description: "Most phases run with single active specialist"
+      example: "Performance Analysis → BC Performance Analyst active"
+      
+    multi_specialist_phases:
+      description: "Complex phases coordinate multiple specialists"
+      example: "Architecture Review → Solutions Architect + Security Auditor + Performance Analyst"
+      
+  constitutional_enforcement:
+    quality_gates:
+      description: "Specialist constitutional constraints as mandatory gates"
+      implementation: "Cannot proceed without specialist validation"
+      
+    conflict_resolution:
+      description: "Multi-specialist disagreement resolution"
+      hierarchy: "Security > Architecture > Performance > Code Quality"
 ```
 
 ## 📋 Built-in Methodologies
+
+### Workflow-Methodology Integration
+
+Version 1.0.0 provides 9 built-in methodologies that correspond directly to workflow pipelines and specialist expertise:
+
+| Methodology | Workflow Pipeline | Primary Specialist | Supporting Specialists |
+|-------------|-------------------|-------------------|----------------------|
+| **Performance Optimization** | `analyze-performance` | BC Performance Analyst | Code Quality Specialist, Database Architect |
+| **Architecture Assessment** | `review-architecture` | BC Solutions Architect | Security Auditor, Performance Analyst |
+| **Data Architecture Optimization** | `optimize-data` | BC Database Architect | Performance Analyst, Code Quality Specialist |
+| **Security Audit** | `conduct-security-review` | BC Security Auditor | API Designer, Code Quality Specialist |
+| **API Design Review** | `api-design-review` | BC API Designer | Security Auditor, Documentation Specialist |
+| **Error Analysis** | `error-analysis` | BC Error Analyst | Debugger, Code Quality Specialist |
+| **Code Quality Assessment** | `code-quality-assessment` | BC Code Quality Specialist | Performance Analyst, Security Auditor |
+| **Integration Assessment** | `integration-assessment` | BC Integration Specialist | API Designer, Security Auditor |
+| **Business Process Analysis** | `business-process-analysis` | BC Business Logic Analyst | Solutions Architect, Database Architect |
 
 ### Performance Optimization Methodology
 ```yaml
@@ -105,33 +213,60 @@ description: "Systematic approach to identifying and resolving BC performance is
 domain: "performance"
 complexity: "intermediate"
 estimated_duration: "2-4 hours"
+workflow_pipeline: "analyze-performance"
+primary_specialist: "bc-performance-analyst"
+constitutional_constraints:
+  - "Performance benchmarks must be established before optimization"
+  - "All recommendations must include impact assessment"
+  - "Database optimizations require data safety validation"
 
 phases:
   - phase_id: "analysis"
     name: "Performance Analysis"
     description: "Comprehensive performance assessment and bottleneck identification"
     duration: "30-60 minutes"
+    active_specialist: "bc-performance-analyst"
+    constitutional_gates:
+      - "Baseline metrics must be established"
+      - "Performance bottlenecks must be quantified"
     
   - phase_id: "prioritization"
     name: "Issue Prioritization"
     description: "Prioritize performance issues by impact and effort"
     duration: "15-30 minutes"
+    active_specialist: "bc-performance-analyst"
+    supporting_specialists: ["bc-solutions-architect"]
+    constitutional_gates:
+      - "Impact assessment required for all identified issues"
+      - "Business priority alignment validated"
     
   - phase_id: "optimization"
     name: "Performance Optimization"
     description: "Apply targeted optimization solutions"
     duration: "60-120 minutes"
+    active_specialist: "bc-performance-analyst"
+    supporting_specialists: ["bc-database-architect", "bc-code-quality-specialist"]
+    constitutional_gates:
+      - "Security implications reviewed by BC Security Auditor"
+      - "Data safety validated by BC Database Architect"
+      - "Code quality standards maintained"
     
   - phase_id: "validation"
     name: "Results Validation"
     description: "Measure and validate performance improvements"
     duration: "30-45 minutes"
+    active_specialist: "bc-performance-analyst"
+    supporting_specialists: ["bc-debugger"]
+    constitutional_gates:
+      - "Performance improvements must be measurable"
+      - "No regression in other performance areas"
+      - "Changes documented for future reference"
 
 success_criteria:
-  - "Performance bottlenecks identified and documented"
-  - "Optimization solutions implemented and validated"
-  - "Performance improvements measured and verified"
-  - "Best practices documented for future reference"
+  - "Performance bottlenecks identified and documented (validated by BC Performance Analyst)"
+  - "Optimization solutions implemented and validated (constitutional compliance verified)"
+  - "Performance improvements measured and verified (quantifiable metrics established)"
+  - "Best practices documented for future reference (BC Documentation Specialist validation)"
 ```
 
 #### Phase 1: Performance Analysis
@@ -421,6 +556,88 @@ interface PerformanceValidation {
 **Outcome**: Methodology successfully completed with documented results
 ```
 
+## 🤖 Specialist-Driven Methodology Execution
+
+### Constitutional Enforcement in Methodologies
+
+Version 1.0.0 introduces constitutional enforcement throughout all methodologies via specialist constraints:
+
+#### Security-First Constitutional Rules
+- **BC Security Auditor**: Cannot approve any solution without security validation
+- **Authority**: Overrides all other specialist recommendations when security is at risk
+- **Implementation**: Automatic security review gate in every methodology phase
+
+#### Quality Gate Hierarchy
+```yaml
+constitutional_hierarchy:
+  security_first:
+    description: "Security concerns override all other considerations"
+    enforcement: "BC Security Auditor has veto power over all methodology outcomes"
+    
+  architecture_integrity:
+    description: "Architectural principles must be maintained"
+    enforcement: "BC Solutions Architect validates system design implications"
+    
+  performance_standards:
+    description: "Performance regressions are not acceptable"
+    enforcement: "BC Performance Analyst validates all changes for performance impact"
+    
+  code_quality_baseline:
+    description: "Code quality standards must be met"
+    enforcement: "BC Code Quality Specialist ensures minimum quality gates"
+```
+
+#### Multi-Specialist Coordination Patterns
+
+Different methodologies activate specialist coordination patterns:
+
+1. **Single Specialist Dominance**: Straightforward domain-specific methodologies
+   - Example: Performance Optimization → BC Performance Analyst leads
+   - Supporting specialists provide domain expertise as needed
+
+2. **Multi-Specialist Collaboration**: Complex methodologies requiring expertise integration
+   - Example: Architecture Assessment → BC Solutions Architect + BC Security Auditor + BC Performance Analyst
+   - Constitutional conflicts resolved through hierarchy
+
+3. **Sequential Specialist Handoffs**: Methodologies with distinct specialist phases
+   - Example: Error Analysis → BC Error Analyst → BC Debugger → BC Code Quality Specialist
+   - Each specialist validates previous phase before taking control
+
+### Methodology Customization via Layer System
+
+Specialists can be customized per methodology through the layer system:
+
+```yaml
+# Project Layer Override Example
+specialist_overrides:
+  bc-performance-analyst:
+    methodology_constraints:
+      bc-performance-optimization:
+        additional_gates:
+          - "Must validate against project-specific performance SLA"
+          - "Integration testing required for all optimizations"
+        required_tools:
+          - "project-performance-monitor"
+          - "custom-benchmark-suite"
+```
+
+### Workflow-Methodology Activation
+
+Methodologies are activated through workflow pipelines, creating seamless specialist integration:
+
+```mermaid
+graph LR
+    A[MCP Prompt] --> B[Workflow Pipeline Detection]
+    B --> C[Methodology Selection]
+    C --> D[Primary Specialist Activation]
+    D --> E[Constitutional Constraint Loading]
+    E --> F[Methodology Execution with Specialist Context]
+    F --> G[Constitutional Quality Gates]
+    G --> H[Multi-Specialist Coordination as Needed]
+    H --> I[Constitutional Compliance Verification]
+    I --> J[Methodology Completion with Specialist Validation]
+```
+
 ### Security Assessment Methodology
 ```yaml
 methodology_id: "bc-security-assessment"
@@ -429,38 +646,71 @@ description: "Comprehensive security review and hardening methodology"
 domain: "security"
 complexity: "advanced"
 estimated_duration: "4-8 hours"
+workflow_pipeline: "conduct-security-review"
+primary_specialist: "bc-security-auditor"
+constitutional_constraints:
+  - "Security vulnerabilities must be classified by severity"
+  - "All recommendations require risk assessment"
+  - "Compliance gaps must be documented and addressed"
+  - "Security changes require architectural validation"
 
 phases:
   - phase_id: "threat_modeling"
     name: "Threat Modeling and Risk Assessment"
     description: "Identify security threats and assess risk exposure"
     duration: "60-90 minutes"
+    active_specialist: "bc-security-auditor"
+    constitutional_gates:
+      - "Threat model must be comprehensive and validated"
+      - "Risk ratings must follow established framework"
     
   - phase_id: "vulnerability_assessment"
     name: "Vulnerability Assessment"
     description: "Systematic security vulnerability identification"
     duration: "90-120 minutes"
+    active_specialist: "bc-security-auditor"
+    supporting_specialists: ["bc-api-designer", "bc-code-quality-specialist"]
+    constitutional_gates:
+      - "All discovered vulnerabilities must be verified"
+      - "OWASP Top 10 compliance validation required"
     
   - phase_id: "compliance_review"
     name: "Compliance and Standards Review"
     description: "Evaluate compliance with security standards and regulations"
     duration: "60-90 minutes"
+    active_specialist: "bc-security-auditor"
+    supporting_specialists: ["bc-solutions-architect"]
+    constitutional_gates:
+      - "Regulatory compliance must be documented"
+      - "Industry standard adherence verified"
     
   - phase_id: "remediation"
     name: "Security Remediation"
     description: "Implement security improvements and hardening"
     duration: "120-180 minutes"
+    active_specialist: "bc-security-auditor"
+    supporting_specialists: ["bc-solutions-architect", "bc-code-quality-specialist"]
+    constitutional_gates:
+      - "Architectural impact validated by BC Solutions Architect"
+      - "Code quality maintained by BC Code Quality Specialist"
+      - "Performance impact assessed by BC Performance Analyst"
     
   - phase_id: "validation"
     name: "Security Validation"
     description: "Validate security improvements and establish monitoring"
     duration: "60-90 minutes"
+    active_specialist: "bc-security-auditor"
+    supporting_specialists: ["bc-debugger"]
+    constitutional_gates:
+      - "Security improvements must be measurable"
+      - "Monitoring and alerting systems established"
+      - "Incident response procedures updated"
 
 success_criteria:
-  - "Security threats identified and risk-assessed"
-  - "Vulnerabilities discovered and remediated"
-  - "Compliance requirements verified and documented"
-  - "Security controls implemented and validated"
+  - "Security threats identified and risk-assessed (validated by BC Security Auditor)"
+  - "Vulnerabilities discovered and remediated (constitutional compliance verified)"
+  - "Compliance requirements verified and documented (regulatory standards met)"
+  - "Security controls implemented and validated (measurable security improvements)"
   - "Ongoing security monitoring established"
 ```
 
@@ -472,32 +722,68 @@ description: "Systematic approach to designing robust BC system integrations"
 domain: "integration"
 complexity: "advanced"
 estimated_duration: "6-12 hours"
+workflow_pipeline: "integration-assessment"
+primary_specialist: "bc-integration-specialist"
+constitutional_constraints:
+  - "All integrations must include error handling and recovery"
+  - "Security implications must be validated for all data exchanges"
+  - "Performance impact must be assessed and documented"
+  - "Integration patterns must follow established architectural principles"
 
 phases:
   - phase_id: "requirements_analysis"
     name: "Integration Requirements Analysis"
     description: "Comprehensive analysis of integration requirements and constraints"
     duration: "90-120 minutes"
+    active_specialist: "bc-integration-specialist"
+    supporting_specialists: ["bc-business-logic-analyst"]
+    constitutional_gates:
+      - "Business requirements must be clearly defined and validated"
+      - "Technical constraints identified and documented"
     
   - phase_id: "architecture_design"
     name: "Integration Architecture Design"
     description: "Design integration architecture and data flow patterns"
     duration: "120-180 minutes"
+    active_specialist: "bc-integration-specialist"
+    supporting_specialists: ["bc-solutions-architect", "bc-api-designer"]
+    constitutional_gates:
+      - "Architecture validated by BC Solutions Architect"
+      - "API design reviewed by BC API Designer"
+      - "Security patterns validated by BC Security Auditor"
     
   - phase_id: "implementation_planning"
     name: "Implementation Planning"
     description: "Detailed implementation plan with timelines and dependencies"
     duration: "60-90 minutes"
+    active_specialist: "bc-integration-specialist"
+    supporting_specialists: ["bc-solutions-architect"]
+    constitutional_gates:
+      - "Implementation plan includes testing strategy"
+      - "Risk mitigation strategies defined"
     
   - phase_id: "development"
     name: "Integration Development"
     description: "Implement integration components with testing"
     duration: "240-360 minutes"
+    active_specialist: "bc-integration-specialist"
+    supporting_specialists: ["bc-code-quality-specialist", "bc-debugger"]
+    constitutional_gates:
+      - "Code quality standards enforced by BC Code Quality Specialist"
+      - "Error handling and logging validated"
+      - "Performance testing completed"
     
   - phase_id: "testing_validation"
     name: "Testing and Validation"
     description: "Comprehensive testing and go-live preparation"
     duration: "120-180 minutes"
+    active_specialist: "bc-integration-specialist"
+    supporting_specialists: ["bc-debugger", "bc-security-auditor"]
+    constitutional_gates:
+      - "Integration testing completed successfully"
+      - "Security validation performed by BC Security Auditor"
+      - "Performance benchmarks met"
+      - "Documentation completed by BC Documentation Specialist"
 
 success_criteria:
   - "Integration requirements clearly defined and validated"
@@ -857,7 +1143,69 @@ specialist_integration:
     learning_facilitation: "Specialist-guided learning during execution"
 ```
 
-## 🔗 Related Documentation
+## � 1.0.0 Methodology Framework: The Future of BC Development
+
+### Revolutionary Workflow Integration
+
+Version 1.0.0 represents a fundamental transformation in how Business Central development challenges are approached:
+
+**From Manual Process → To Intelligent Orchestration**
+- Traditional: Developers manually follow methodology steps
+- 1.0.0: AI specialists automatically guide execution with constitutional enforcement
+
+**From Generic Guidance → To Specialized Expertise** 
+- Traditional: One-size-fits-all methodology documentation
+- 1.0.0: 14 domain specialist personas with constitutional constraints
+
+**From Isolated Steps → To Coordinated Workflows**
+- Traditional: Independent methodology phases
+- 1.0.0: Multi-specialist coordination with automatic handoffs and validation
+
+### The Constitutional Advantage
+
+The introduction of constitutional constraints revolutionizes methodology execution:
+
+```yaml
+constitutional_benefits:
+  quality_assurance:
+    description: "Specialist constitutional rules prevent shortcuts and ensure thoroughness"
+    impact: "Consistent high-quality outcomes across all methodology executions"
+    
+  domain_expertise:
+    description: "Each specialist brings deep domain knowledge and constraints"
+    impact: "Methodology execution informed by genuine expertise, not generic guidance"
+    
+  automatic_validation:
+    description: "Constitutional gates provide automatic quality validation"
+    impact: "Reduced human error and increased confidence in results"
+    
+  conflict_resolution:
+    description: "Clear constitutional hierarchy resolves specialist disagreements"
+    impact: "Security > Architecture > Performance > Quality precedence ensures sound decisions"
+```
+
+### Real-World Impact
+
+The 1.0.0 methodology framework transforms common BC development scenarios:
+
+- **Performance Crisis**: `analyze-performance` workflow → BC Performance Analyst → Constitutional performance gates → Multi-specialist validation → Guaranteed measurable improvements
+- **Security Incident**: `conduct-security-review` workflow → BC Security Auditor → Constitutional security gates → Cross-domain security validation → Comprehensive security hardening
+- **Architecture Evolution**: `review-architecture` workflow → BC Solutions Architect → Constitutional design gates → Performance and security validation → Future-proof architectural improvements
+
+### Getting Started with 1.0.0 Workflows
+
+1. **Install with One Command**: `npx bc-knowledgebase-mcp`
+2. **Choose Your Challenge**: Use MCP prompts to select appropriate workflow
+3. **Trust the Specialists**: Let constitutional constraints guide decision-making
+4. **Experience the Transformation**: Systematic, expert-driven, validated outcomes
+
+The methodology framework is no longer just documentation—it's intelligent, specialist-driven, constitutionally-constrained execution that ensures consistent, high-quality outcomes for every Business Central development challenge.
+
+---
+
+*The 1.0.0 Methodology Framework: Where systematic processes meet intelligent automation, constitutional governance, and genuine domain expertise.*
+
+## �🔗 Related Documentation
 
 - **[Methodology Customization](Methodology-Customization)** - Creating custom methodologies
 - **[Specialists System](Specialists-System)** - AI persona integration
