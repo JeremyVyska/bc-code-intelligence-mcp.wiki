@@ -6,7 +6,7 @@ Get the BC Knowledge Base MCP Server running in minutes with **contract validati
 
 ## ✨ Quick Install for VS Code
 
-[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bckb-mcp-server%22%5D%7D)
+[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bc-code-intelligence-mcp%22%5D%7D)
 
 *One-click installation for VS Code. After installation, switch to Agent Mode and start using workflows.*
 
@@ -24,10 +24,10 @@ Get the BC Knowledge Base MCP Server running in minutes with **contract validati
 
 ```bash
 # Install globally
-npm install -g bckb-mcp-server
+npm install -g bc-code-intelligence-mcp
 
 # Or locally in your project
-npm install bckb-mcp-server
+npm install bc-code-intelligence-mcp
 ```
 
 ### Option 2: From Source
@@ -44,10 +44,10 @@ Test your installation:
 
 ```bash
 # Check version
-npx bckb-mcp-server --version
+npx bc-code-intelligence-mcp --version
 
 # Health check
-npx bckb-mcp-server --health-check
+npx bc-code-intelligence-mcp --health-check
 ```
 
 Expected output:
@@ -68,9 +68,9 @@ Add to your `mcp.json`:
 ```json
 {
   "servers": {
-    "bckb": {
+    "bc-code-intel": {
       "command": "npx",
-      "args": ["bckb-mcp-server"]
+      "args": ["bc-code-intelligence-mcp"]
     }
   }
 }
@@ -84,7 +84,7 @@ Add to `claude_desktop_config.json`:
   "mcpServers": {
     "bc-knowledge": {
       "command": "npx",
-      "args": ["bckb-mcp-server"]
+      "args": ["bc-code-intelligence-mcp"]
     }
   }
 }
@@ -98,7 +98,7 @@ Add to Cursor's MCP configuration:
   "mcpServers": {
     "bc-knowledge": {
       "command": "npx",
-      "args": ["bckb-mcp-server"]
+      "args": ["bc-code-intelligence-mcp"]
     }
   }
 }
@@ -121,7 +121,7 @@ You'll experience:
 ## � Configuration (Optional)
 
 ### Basic Setup
-Create `.bckb-config.json` in your project root:
+Create `.bc-code-intel-config.json` in your project root:
 
 ```json
 {
@@ -140,7 +140,7 @@ Create `.bckb-config.json` in your project root:
       "priority": 100,
       "source": { 
         "type": "local", 
-        "location": "./bckb-overrides" 
+        "location": "./bc-code-intel-overrides" 
       }
     }
   ]
@@ -154,7 +154,7 @@ Create `.bckb-config.json` in your project root:
 export BC_VERSION="24.0"
 
 # Enable debug mode
-export DEBUG="bckb:*"
+export DEBUG="bc-code-intel:*"
 
 # Custom configuration path
 export BCKB_CONFIG_PATH="/path/to/config.json"
@@ -172,7 +172,7 @@ export PATH=~/.npm-global/bin:$PATH
 
 **Port Conflicts**:
 ```bash
-npx bckb-mcp-server --port 3001
+npx bc-code-intelligence-mcp --port 3001
 ```
 
 **Node Version Issues**:
@@ -184,24 +184,24 @@ nvm install 18 && nvm use 18
 **MCP Tools Not Working**:
 ```bash
 # Run contract validation
-npx bckb-mcp-server --validate-contracts
+npx bc-code-intelligence-mcp --validate-contracts
 
 # Check for dead ends
-DEBUG=bckb:contracts npx bckb-mcp-server
+DEBUG=bc-code-intel:contracts npx bc-code-intelligence-mcp
 ```
 
 ### Debug Mode
 
 Enable verbose logging:
 ```bash
-DEBUG=bckb:* npx bckb-mcp-server
+DEBUG=bc-code-intel:* npx bc-code-intelligence-mcp
 ```
 
 ### Health Check
 
 Full system validation:
 ```bash
-npx bckb-mcp-server --health-check --verbose
+npx bc-code-intelligence-mcp --health-check --verbose
 ```
 
 ## 🌟 What's New in v1.1.0
@@ -230,8 +230,8 @@ npx bckb-mcp-server --health-check --verbose
 
 ## 📞 Getting Help
 
-1. **Debug**: Use `DEBUG=bckb:* npx bckb-mcp-server`
-2. **Health Check**: Run `npx bckb-mcp-server --health-check`
+1. **Debug**: Use `DEBUG=bc-code-intel:* npx bc-code-intelligence-mcp`
+2. **Health Check**: Run `npx bc-code-intelligence-mcp --health-check`
 3. **Documentation**: Check specific guides for your use case
 4. **Community**: GitHub Discussions
 5. **Issues**: GitHub Issues for bugs
