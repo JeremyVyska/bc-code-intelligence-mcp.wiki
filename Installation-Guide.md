@@ -1,12 +1,12 @@
 # Installation Guide
 
-Get the BC Knowledge Base MCP Server running in minutes with **contract validation**, **workflow orchestration** and **14 AI specialists**.
+Get the BC Code Intelligence MCP Server v1.2.0 running in minutes with the **Complete Specialist Bundle** - smart discovery, seamless handoffs, and 14 AI specialists.
 
-> **🛡️ v1.1.0**: Zero Dead Ends Guarantee - All 8 MCP tools guaranteed to work reliably for AI agents.
+> **🎯 v1.2.0**: Complete Specialist Bundle - 20+ MCP tools with intelligent specialist consultation system.
 
 ## ✨ Quick Install for VS Code
 
-[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bc-code-intelligence-mcp%22%5D%7D)
+[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bc-code-intel&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bc-code-intelligence-mcp%22%5D%7D)
 
 *One-click installation for VS Code. After installation, switch to Agent Mode and start using workflows.*
 

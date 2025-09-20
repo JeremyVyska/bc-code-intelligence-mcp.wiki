@@ -1,28 +1,28 @@
-# Business Central Knowledge Base MCP Server
+# BC Code Intelligence MCP Server v1.2.0
 
-[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bckb&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bckb-mcp-server%22%5D%7D)
+[![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bc-code-intel&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bc-code-intelligence-mcp%22%5D%7D)
 
-**Transform your Business Central development** with **persona-driven workflow orchestration** - your intelligent assistant for structured BC development, optimization, and best practices.
+**Transform your Business Central development** with the **Complete Specialist Bundle** - intelligent specialist consultation system with seamless handoffs, smart discovery, and context-preserving workflows.
 
-## 🚀 What is the BC Knowledge Base MCP Server?
+## 🚀 What is the BC Code Intelligence MCP Server?
 
-The BC Knowledge Base MCP Server is a **Model Context Protocol** implementation that provides:
+The BC Code Intelligence MCP Server v1.2.0 delivers the **Complete Specialist Bundle** - a **Model Context Protocol** implementation that provides:
 
-### 🔄 **Workflow Orchestration**
-- **9 Structured Workflows**: From code optimization to developer onboarding
-- **14 AI Specialists**: Domain experts guide each development stage
-- **Constitutional Gates**: Automated BC best practices enforcement
-- **Progress Tracking**: Session management with methodology validation
+### 🎯 **Complete Specialist Bundle (v1.2.0)**
+- **Smart Specialist Discovery**: Intelligent routing to 14 BC domain experts
+- **Seamless Handoffs**: Context-preserving transitions with full conversation history
+- **Agent-Friendly Onboarding**: Natural specialist team introductions for coding agents
+- **Persistent Sessions**: Long-running conversations with accumulated context
 
 ### 🧠 **Intelligent Knowledge System**
-- **109+ BC Topics**: Comprehensive coverage across 24 domains
+- **108+ BC Topics**: Comprehensive coverage across 24 domains
 - **Layered Architecture**: Embedded → Company → Team → Project overrides
 - **Version Awareness**: BC version-compatible knowledge and patterns
 - **Semantic Search**: AI-powered knowledge discovery
 
-### 🛡️ **Production-Ready Reliability**
-- **Zero Dead Ends**: All tool functionality guaranteed to work
-- **8 Streamlined Tools**: Optimized for AI agent discovery
+### �️ **Production-Ready Development Infrastructure**
+- **20+ MCP Tools**: Complete toolkit for specialist engagement and knowledge discovery
+- **9 Workflow Orchestration**: Persona-driven development pipelines
 - **Contract Validation**: Automated testing prevents interface drift
 - **Universal Compatibility**: Works in Claude, VS Code, Cursor, and any MCP client
 
@@ -54,7 +54,6 @@ The BC Knowledge Base MCP Server is a **Model Context Protocol** implementation 
 ### Developer Resources
 - **[Contributing Guide](Contributing-Guide)** - How to contribute to the project
 - **[API Reference](API-Reference)** - Technical API documentation
-- **[Architecture Deep Dive](Architecture-Deep-Dive)** - Internal system design
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🏢 Who Benefits?

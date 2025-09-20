@@ -1,52 +1,371 @@
-# MCP Tools Reference# MCP Tools Reference
+# MCP Tools Reference
 
+Complete reference for all Model Context Protocol tools provided by the BC Code Intelligence MCP Server v1.2.0. Experience the **Complete Specialist Bundle** with **smart discovery**, **seamless handoffs**, and **20+ intelligent tools** for enhanced development workflows.
 
+> **🎯 v1.2.0 - Complete Specialist Bundle**: 20+ MCP tools including specialist discovery, context-preserving handoffs, agent onboarding, and comprehensive BC knowledge access.
 
-Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.2. Experience revolutionary **constitutional governance** with **14 AI specialists** through **streamlined 8-tool interface** for enhanced agentic discovery and usability.Complete reference for all Model Context Protocol tools provided by the BC Knowledge Base MCP Server 1.0.2. Experience revolutionary **constitutional governance** with **14 AI specialists** through **streamlined 8-tool interface** for enhanced agentic discovery and usability.
+## 🎯 Tool Categories Overview
 
+### 🤖 Specialist Discovery Tools (3 tools)
+**Smart specialist routing and discovery**
+- **discover_specialists** - Intelligent specialist recommendations based on query analysis
+- **browse_specialists** - Browse available specialists by category or domain
+- **get_specialist_info** - Detailed information about specific specialists
 
+### 🔄 Specialist Consultation Tools (3 tools)  
+**Direct specialist engagement and advice**
+- **suggest_specialist** - Get specialist recommendations for questions
+- **get_specialist_advice** - Engage specialists in conversation with context
+- **list_specialists** - List all available specialists with filtering
 
-> **🎯 v1.0.2 Updates**: **Streamlined to 8 Core Tools** - Consolidated from 19 tools to 8 intelligent tools with smart routing for improved AI agent discovery and usability. All previous functionality preserved through intelligent delegation.> **🎯 v1.0.2 Updates**: **Streamlined to 8 Core Tools** - Consolidated from 19 tools to 8 intelligent tools with smart routing for improved AI agent discovery and usability. All previous functionality preserved through intelligent delegation.
+### 🚀 Agent Onboarding Tools (3 tools)
+**Natural team introductions for coding agents**
+- **introduce_bc_specialists** - Natural team introduction optimized for agents
+- **get_specialist_introduction** - Get formatted specialist introductions
+- **suggest_next_specialist** - Context-aware next specialist suggestions
 
+### 🌉 Specialist Handoff Tools (3 tools)
+**Context-preserving specialist transitions**
+- **handoff_to_specialist** - Transfer conversation with full context preservation
+- **bring_in_specialist** - Bring additional specialist into existing conversation
+- **get_handoff_summary** - Generate handoff summaries and session analytics
 
+### 📚 Core Knowledge Tools (9 tools)
+**BC knowledge discovery and retrieval**
+- **find_bc_knowledge** - Universal BC knowledge search
+- **get_bc_knowledge** - Retrieve specific BC topics
+- **search_knowledge** - Advanced knowledge search with filtering
+- **get_topic** - Get detailed topic information
+- **list_domains** - Browse knowledge domains
+- **search_topics** - Search within specific domains
+- **get_methodology** - Access development methodologies
+- **get_workflow_phase** - Get specific workflow phase guidance
+- **validate_bc_pattern** - Validate BC patterns and practices
 
-## 🎯 8 Core Tools Overview## 🎯 8 Core Tools Overview
+### 🔄 Workflow Orchestration Tools (6 tools)
+**Structured development workflows**
+- **workflow_code_optimization** - Code optimization workflows
+- **workflow_architecture_review** - Architecture review processes
+- **workflow_security_audit** - Security audit workflows  
+- **workflow_performance_analysis** - Performance analysis workflows
+- **workflow_integration_design** - Integration design workflows
+- **workflow_testing_strategy** - Testing strategy workflows
 
+---
 
+## 🤖 Specialist Discovery Tools
 
-### Streamlined Tool Interface### Streamlined Tool Interface
+### discover_specialists
+**Intelligent specialist routing based on query analysis**
 
+```json
+{
+  "name": "discover_specialists",
+  "description": "Get intelligent specialist recommendations based on query analysis with confidence scoring",
+  "parameters": {
+    "query": "Query or problem description to find relevant specialists",
+    "max_suggestions": "Maximum number of specialist suggestions (default: 3)",
+    "include_examples": "Include example queries for each specialist (default: true)"
+  }
+}
+```
 
+**Usage Example:**
+```json
+{
+  "query": "My AL code is running slowly when processing large datasets",
+  "max_suggestions": 2,
+  "include_examples": true
+}
+```
 
-**8 Intelligent Tools** designed for optimal AI agent discovery and workflow orchestration:**8 Intelligent Tools** designed for optimal AI agent discovery and workflow orchestration:
+**Returns:** Ranked list of specialists with confidence scores, expertise explanations, and example scenarios.
 
+### browse_specialists
+**Browse available specialists by category or domain**
 
+```json
+{
+  "name": "browse_specialists",
+  "description": "Browse all available specialists with optional filtering by domain/category",
+  "parameters": {
+    "category": "Filter by domain/category (optional)",
+    "include_details": "Include detailed specialist information (default: false)"
+  }
+}
+```
 
-```yaml```yaml
+### get_specialist_info
+**Detailed information about specific specialists**
 
-constitutional_governance:constitutional_governance:
+```json
+{
+  "name": "get_specialist_info", 
+  "description": "Get comprehensive information about a specific specialist",
+  "parameters": {
+    "specialist_id": "ID of the specialist (e.g., 'dean-debug')",
+    "include_examples": "Include example scenarios and usage (default: true)"
+  }
+}
+```
 
-  security_absolute_authority: "BC Security Auditor constitutional override in all security matters"  security_absolute_authority: "BC Security Auditor constitutional override in all security matters"
+---
 
-  quality_standards_enforcement: "Constitutional constraints prevent quality shortcuts"  quality_standards_enforcement: "Constitutional constraints prevent quality shortcuts"
+## 🔄 Specialist Consultation Tools
 
-  specialist_domain_authority: "Domain experts have constitutional authority in their expertise areas"  specialist_domain_authority: "Domain experts have constitutional authority in their expertise areas"
+### suggest_specialist
+**Get specialist recommendations for questions**
 
-  systematic_workflow_validation: "Multi-phase constitutional gates ensure reliable outcomes"  systematic_workflow_validation: "Multi-phase constitutional gates ensure reliable outcomes"
+```json
+{
+  "name": "suggest_specialist",
+  "description": "Get specialist recommendations based on a development question",
+  "parameters": {
+    "question": "Development question or challenge (min 10 characters)",
+    "context": "Additional context about the problem (optional)"
+  }
+}
+```
 
-``````
+### get_specialist_advice
+**Engage specialists in conversation with context**
 
+```json
+{
+  "name": "get_specialist_advice",
+  "description": "Get advice from a specific specialist with conversation context",
+  "parameters": {
+    "specialist_id": "ID of the specialist to consult",
+    "message": "Message or question for the specialist",
+    "session_id": "Session ID for multi-turn conversations (optional)",
+    "problem_context": "Overall problem being solved (optional)"
+  }
+}
+```
 
+### list_specialists
+**List all available specialists with filtering**
 
-## 📋 Quick Reference## 📋 Quick Reference
+```json
+{
+  "name": "list_specialists",
+  "description": "List all available BC specialists with optional filtering",
+  "parameters": {
+    "domain": "Filter by domain (e.g., 'performance', 'security') (optional)",
+    "expertise": "Filter by expertise area (optional)"
+  }
+}
+```
 
+---
 
+## 🚀 Agent Onboarding Tools
 
-| Tool | Purpose | Key Features || Tool | Purpose | Key Features |
+### introduce_bc_specialists
+**Natural team introduction optimized for agents**
 
-|------|---------|--------------||------|---------|--------------|
+```json
+{
+  "name": "introduce_bc_specialists",
+  "description": "Get a natural team introduction to BC specialists optimized for coding agents",
+  "parameters": {
+    "context": "Current development context or project type (optional)",
+    "focus_areas": "Areas of interest or immediate needs (optional)"
+  }
+}
+```
 
-| **🔍 `find_bc_knowledge`** | Search topics, specialists, workflows | Universal BC knowledge discovery || **🔍 `find_bc_knowledge`** | Search topics, specialists, workflows | Universal BC knowledge discovery |
+### get_specialist_introduction  
+**Get formatted specialist introductions**
+
+```json
+{
+  "name": "get_specialist_introduction",
+  "description": "Get a formatted introduction for specific specialists",
+  "parameters": {
+    "specialist_ids": "List of specialist IDs to introduce",
+    "include_scenarios": "Include usage scenarios (default: true)"
+  }
+}
+```
+
+### suggest_next_specialist
+**Context-aware next specialist suggestions**
+
+```json
+{
+  "name": "suggest_next_specialist",
+  "description": "Get context-aware suggestions for the next specialist to engage",
+  "parameters": {
+    "current_work": "Description of current development work",
+    "previous_specialists": "List of previously consulted specialists (optional)"
+  }
+}
+```
+
+---
+
+## 🌉 Specialist Handoff Tools
+
+### handoff_to_specialist
+**Transfer conversation with full context preservation**
+
+```json
+{
+  "name": "handoff_to_specialist", 
+  "description": "Hand off conversation to another specialist with full context",
+  "parameters": {
+    "target_specialist_id": "ID of specialist to hand off to",
+    "handoff_type": "Type of handoff: transfer, consultation, collaboration, escalation",
+    "context_summary": "Summary of current conversation context",
+    "reason": "Reason for the handoff",
+    "session_id": "Current session ID (optional)"
+  }
+}
+```
+
+### bring_in_specialist
+**Bring additional specialist into existing conversation**
+
+```json
+{
+  "name": "bring_in_specialist",
+  "description": "Bring an additional specialist into the current conversation",
+  "parameters": {
+    "specialist_id": "ID of specialist to bring in",
+    "context": "Why this specialist is needed",
+    "session_id": "Current session ID (optional)"
+  }
+}
+```
+
+### get_handoff_summary
+**Generate handoff summaries and session analytics**
+
+```json
+{
+  "name": "get_handoff_summary",
+  "description": "Get summary of specialist handoffs and session analytics",
+  "parameters": {
+    "session_id": "Session ID to analyze (optional - defaults to current)",
+    "include_recommendations": "Include next steps recommendations (default: true)"
+  }
+}
+```
+
+---
+
+## 📚 Core Knowledge Tools
+
+### find_bc_knowledge
+**Universal BC knowledge search**
+
+```json
+{
+  "name": "find_bc_knowledge",
+  "description": "Search BC knowledge topics, specialists, or workflows",
+  "parameters": {
+    "query": "Search query or question about BC development",
+    "search_type": "Type of search: topics, specialists, workflows, all (default: all)",
+    "bc_version": "Business Central version (e.g., 'BC22', 'BC20') (optional)",
+    "limit": "Maximum number of results (default: 10)"
+  }
+}
+```
+
+### get_bc_knowledge
+**Retrieve specific BC topics**
+
+```json
+{
+  "name": "get_bc_knowledge",
+  "description": "Get detailed information about specific BC knowledge topics",
+  "parameters": {
+    "topic": "Specific topic name or keyword",
+    "bc_version": "Business Central version compatibility (optional)",
+    "include_examples": "Include code examples (default: true)"
+  }
+}
+```
+
+### search_knowledge
+**Advanced knowledge search with filtering**
+
+```json
+{
+  "name": "search_knowledge",
+  "description": "Advanced search with domain and version filtering",
+  "parameters": {
+    "query": "Search query",
+    "domains": "Domains to search in (array)",
+    "bc_versions": "BC versions to filter by (array)", 
+    "limit": "Maximum results (default: 10)"
+  }
+}
+```
+
+---
+
+## 🎯 Best Practices for Tool Usage
+
+### � Specialist Workflow Pattern
+1. **Discover** → Use `discover_specialists` for intelligent routing
+2. **Consult** → Use `get_specialist_advice` for conversations
+3. **Handoff** → Use `handoff_to_specialist` for transitions
+4. **Summarize** → Use `get_handoff_summary` for analytics
+
+### 🧠 Knowledge Discovery Pattern  
+1. **Search** → Use `find_bc_knowledge` for broad discovery
+2. **Retrieve** → Use `get_bc_knowledge` for specific topics
+3. **Validate** → Use `validate_bc_pattern` for best practices
+
+### 🚀 Agent Onboarding Pattern
+1. **Introduce** → Use `introduce_bc_specialists` first
+2. **Suggest** → Use `suggest_next_specialist` for guidance  
+3. **Engage** → Use `get_specialist_advice` for conversations
+
+---
+
+## 🎭 14 Available BC Specialists
+
+**Core Development Specialists:**
+- **alex-architect** - Solution Design & Requirements Expert
+- **sam-coder** - Expert Development Accelerator  
+- **dean-debug** - Performance & Troubleshooting Specialist
+- **eva-errors** - Error Handling & Exception Management
+
+**Quality & Security Specialists:**
+- **quinn-tester** - Testing Strategy & Validation Expert
+- **roger-reviewer** - Code Quality & Standards Guardian
+- **seth-security** - Security & Permission Management
+
+**Integration & Architecture Specialists:**
+- **jordan-bridge** - Integration & Extensibility Architect
+- **logan-legacy** - Code Archaeology & System Analysis
+
+**User Experience & Business Specialists:**
+- **uma-ux** - User Experience & Interface Design
+- **morgan-market** - AppSource & ISV Business Expert
+
+**Knowledge & Learning Specialists:**
+- **taylor-docs** - Documentation & Knowledge Management
+- **maya-mentor** - Teaching-Focused Development Guide
+- **casey-copilot** - AI-Enhanced Development Coach
+
+---
+
+## � Version History
+
+### v1.2.0 - Complete Specialist Bundle
+- Added 9 new specialist-focused tools (discovery, onboarding, handoffs)
+- Enhanced specialist consultation with context preservation
+- Intelligent specialist routing and recommendations
+- Agent-optimized onboarding and team introductions
+
+### v1.1.x - Previous Releases
+- Core knowledge tools and workflow orchestration
+- Basic specialist consultation
+- Layer-based knowledge architecture
 
 | **🤖 `ask_bc_expert`** | Ask any BC question with auto-specialist selection | Smart routing with onboarding detection || **🤖 `ask_bc_expert`** | Ask any BC question with auto-specialist selection | Smart routing with onboarding detection |
 
