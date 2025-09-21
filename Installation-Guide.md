@@ -1,8 +1,8 @@
 # Installation Guide
 
-Get the BC Code Intelligence MCP Server v1.2.0 running in minutes with the **Complete Specialist Bundle** - smart discovery, seamless handoffs, and 14 AI specialists.
+Get the BC Code Intelligence MCP Server running in minutes with **Enhanced Developer Workflows** - smart discovery, seamless handoffs, and 14 AI specialists.
 
-> **🎯 v1.2.0**: Complete Specialist Bundle - 20+ MCP tools with intelligent specialist consultation system.
+> **🎯 Enhanced Developer Workflows**: 20+ MCP tools with intelligent specialist consultation system.
 
 ## ✨ Quick Install for VS Code
 
@@ -52,7 +52,7 @@ npx bc-code-intelligence-mcp --health-check
 
 Expected output:
 ```
-BC Knowledge Base MCP Server v1.1.0 🚀
+BC Code Intelligence MCP Server 🚀
 ✅ Contract validation system active
 ✅ 8 streamlined MCP tools ready
 ✅ 14 AI specialists loaded
@@ -204,7 +204,7 @@ Full system validation:
 npx bc-code-intelligence-mcp --health-check --verbose
 ```
 
-## 🌟 What's New in v1.1.0
+## 🌟 Current Features
 
 ### 🛡️ Contract Validation System
 - **Zero Dead Ends**: All 8 tools guaranteed to work
@@ -247,4 +247,4 @@ After installation:
 
 ---
 
-*Installation complete? Continue to the [Quick Start Guide](Quick-Start) to begin using your BC Knowledge Base MCP Server v1.1.0.*
+*Installation complete? Continue to the [Quick Start Guide](Quick-Start) to begin using your BC Code Intelligence MCP Server.*

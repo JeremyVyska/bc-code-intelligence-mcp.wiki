@@ -599,14 +599,15 @@ adaptive_expertise:
 ```yaml
 # Specialist versioning
 versioning:
-  current_version: "1.2.0"
   compatibility: "backward"
   
-  changelog:
-    "1.2.0":
-      - "Added BC 24 compatibility"
-      - "Enhanced error handling patterns"
-      - "Updated security recommendations"
+  # Recent updates
+  recent_updates:
+    - "Enhanced workflow prompts and external MCP tool discovery"
+    - "Improved specialist consultation system"
+    - "Added BC 24 compatibility"
+    - "Enhanced error handling patterns"
+    - "Updated security recommendations"
     "1.1.0":
       - "Added industry-specific examples"
       - "Improved response formatting"

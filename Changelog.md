@@ -1,6 +1,45 @@
 # Changelog
 
-## 🛡️ v1.1.0 - Contract Validation System
+## � v1.3.0 - Enhanced Developer Workflows
+
+**Complete Developer Lifecycle Coverage** - Revolutionary workflow prompts and extensibility enhancements for seamless development:
+
+### New Features
+- ✅ **5 New Workflow Prompts** - Added app_takeover, spec_analysis, bug_investigation, monolith_to_modules, data_flow_tracing
+- ✅ **Enhanced Prompt System** - External MCP tool discovery guidance with actionable instructions
+- ✅ **Dynamic Specialist Discovery** - Removed hardcoded logic, enabled full YAML-based extensibility
+- ✅ **Improved Onboarding** - Enhanced specialist consultation with better UX
+- ✅ **Full Lifecycle Coverage** - From requirements to deployment, investigation to refactoring
+
+### Breaking Changes
+- None - fully backward compatible
+
+### Technical Improvements
+- Enhanced EnhancedPromptService with external tool discovery
+- Updated WorkflowService with new prompt mappings
+- Improved specialist discovery system architecture
+- Better test validation for all workflow prompts
+
+## 🛡️ v1.2.0 - Complete Specialist Bundle
+
+**Smart Discovery and Seamless Handoffs** - Revolutionary specialist consultation system with context preservation:
+
+### New Features
+- ✅ **Smart Specialist Discovery** - Intelligent routing to 14 BC domain experts
+- ✅ **Seamless Handoffs** - Context-preserving transitions with full conversation history
+- ✅ **Agent-Friendly Onboarding** - Natural specialist team introductions for coding agents
+- ✅ **Persistent Sessions** - Long-running conversations with accumulated context
+- ✅ **9 New Specialist Tools** - Complete specialist consultation toolkit
+
+### Breaking Changes
+- None - fully backward compatible
+
+### Technical Improvements
+- Added specialist discovery, onboarding, and handoff tools
+- Enhanced context preservation across specialist consultations
+- Improved agent workflow integration
+
+## �🛡️ v1.1.0 - Contract Validation System
 
 **Zero Dead Ends Guarantee** - Revolutionary automated contract validation ensures all MCP tools work reliably:
 

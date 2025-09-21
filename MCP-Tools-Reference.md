@@ -1,8 +1,8 @@
 # MCP Tools Reference
 
-Complete reference for all Model Context Protocol tools provided by the BC Code Intelligence MCP Server v1.2.0. Experience the **Complete Specialist Bundle** with **smart discovery**, **seamless handoffs**, and **20+ intelligent tools** for enhanced development workflows.
+Complete reference for all Model Context Protocol tools provided by the BC Code Intelligence MCP Server. Experience **Enhanced Developer Workflows** with **smart discovery**, **seamless handoffs**, and **20+ intelligent tools** for enhanced development workflows.
 
-> **🎯 v1.2.0 - Complete Specialist Bundle**: 20+ MCP tools including specialist discovery, context-preserving handoffs, agent onboarding, and comprehensive BC knowledge access.
+> **🎯 Enhanced Developer Workflows**: 20+ MCP tools including specialist discovery, context-preserving handoffs, agent onboarding, and comprehensive BC knowledge access.
 
 ## 🎯 Tool Categories Overview
 
@@ -355,6 +355,12 @@ Complete reference for all Model Context Protocol tools provided by the BC Code 
 ---
 
 ## � Version History
+
+### v1.3.0 - Enhanced Developer Workflows
+- Added 5 new workflow prompts for full developer lifecycle coverage
+- Enhanced prompt system with external MCP tool discovery guidance
+- Improved onboarding experience with enhanced specialist consultation
+- Dynamic specialist discovery system for increased extensibility
 
 ### v1.2.0 - Complete Specialist Bundle
 - Added 9 new specialist-focused tools (discovery, onboarding, handoffs)

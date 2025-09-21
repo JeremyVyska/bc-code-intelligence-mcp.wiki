@@ -1,14 +1,14 @@
-# BC Code Intelligence MCP Server v1.2.0
+# BC Code Intelligence MCP Server
 
 [![Install with NPX in VS Code](https://img.shields.io/badge/Install%20with%20NPX-VS%20Code-blue?style=for-the-badge&logo=visual-studio-code)](https://vscode.dev/redirect/mcp/install?name=bc-code-intel&config=%7B%22type%22%3A%22stdio%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22bc-code-intelligence-mcp%22%5D%7D)
 
-**Transform your Business Central development** with the **Complete Specialist Bundle** - intelligent specialist consultation system with seamless handoffs, smart discovery, and context-preserving workflows.
+**Transform your Business Central development** with intelligent specialist consultation, seamless handoffs, smart discovery, and context-preserving workflows.
 
 ## 🚀 What is the BC Code Intelligence MCP Server?
 
-The BC Code Intelligence MCP Server v1.2.0 delivers the **Complete Specialist Bundle** - a **Model Context Protocol** implementation that provides:
+The BC Code Intelligence MCP Server delivers **Enhanced Developer Workflows** - a **Model Context Protocol** implementation that provides:
 
-### 🎯 **Complete Specialist Bundle (v1.2.0)**
+### 🎯 **Enhanced Developer Workflows**
 - **Smart Specialist Discovery**: Intelligent routing to 14 BC domain experts
 - **Seamless Handoffs**: Context-preserving transitions with full conversation history
 - **Agent-Friendly Onboarding**: Natural specialist team introductions for coding agents
