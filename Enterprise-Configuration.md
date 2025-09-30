@@ -10,25 +10,16 @@ This guide shows how to configure the BC Code Intelligence MCP Server for organi
 - **Git-based knowledge management** for version control and collaboration
 - **Simple layer override system** for organizational hierarchy
 
-## 🎯 Actual Capabilities (Reality Check)
+## 🎯 Layer Capabilities
 
 The BC Code Intelligence MCP Server provides a **simple but effective** layer-based knowledge system:
 
-### What Actually Works
 - ✅ **Local file overrides** - Project-specific knowledge in `./bc-code-intel-overrides/`
 - ✅ **Git repository layers** - Team/company knowledge from Git repos  
 - ✅ **Priority-based resolution** - Higher priority layers override lower ones
 - ✅ **Basic authentication** - Token-based auth for private Git repos
 - ✅ **Embedded knowledge base** - 87+ BC topics across 24 domains
 - ✅ **Simple configuration** - JSON/YAML config files
-
-### What This Guide Does NOT Cover  
-- ❌ Multi-tenant architecture (doesn't exist)
-- ❌ Azure AD integration (not implemented)
-- ❌ Business unit isolation (fantasy)
-- ❌ Enterprise monitoring dashboards (not built)
-- ❌ Kubernetes deployments (unnecessary complexity)
-- ❌ "Constitutional governance" (marketing speak)
 
 ## 🏗️ Simple Multi-Team Architecture
 
