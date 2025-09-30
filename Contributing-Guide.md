@@ -780,7 +780,7 @@ support_options:
 
 - **[Code of Conduct](https://github.com/bc-knowledge/bc-knowledgebase-mcp/blob/main/CODE_OF_CONDUCT.md)** - Community guidelines
 - **[Architecture Documentation](Architecture-Deep-Dive)** - Technical architecture details
-- **[API Reference](API-Reference)** - Complete API documentation
+
 - **[Testing Guide](Testing-Guide)** - Comprehensive testing information
 
 ---

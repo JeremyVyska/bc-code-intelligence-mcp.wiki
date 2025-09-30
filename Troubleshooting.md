@@ -692,7 +692,7 @@ bc-mcp --search-docs "keyword"
 - **[Installation Guide](Installation-Guide)** - Initial setup instructions
 - **[Configuration Guide](Basic-Configuration)** - Configuration options
 - **[Performance Optimization](Performance-Optimization)** - Optimization techniques
-- **[API Reference](API-Reference)** - Technical API documentation
+
 
 ---
 

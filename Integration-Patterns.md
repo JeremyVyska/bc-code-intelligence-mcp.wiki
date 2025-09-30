@@ -937,7 +937,7 @@ roi_framework:
 ## 🔗 Related Documentation
 
 - **[Knowledge Overrides](Knowledge-Overrides)** - Creating custom knowledge content
-- **[Custom Specialists](Custom-Specialists)** - Building domain-focused AI personas
+
 - **[Methodology Customization](Methodology-Customization)** - Customizing AI workflows
 - **[Basic Configuration](Basic-Configuration)** - Initial setup and configuration
 

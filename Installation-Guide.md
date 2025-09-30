@@ -242,7 +242,7 @@ After installation:
 
 1. **[Quick Start Guide](Quick-Start)** - Learn the 8 streamlined tools
 2. **[MCP Tools Reference](MCP-Tools-Reference)** - Complete tool documentation
-3. **[Configuration Guide](Configuration-Layers)** - Advanced customization
+3. **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team layer setup
 4. **[Best Practices](Best-Practices)** - Workflow patterns
 
 ---

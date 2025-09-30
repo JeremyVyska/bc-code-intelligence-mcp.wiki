@@ -1,6 +1,6 @@
 # Layer System Overview
 
-The BC Knowledge Base MCP Server uses a sophisticated **layered architecture** that enables zero-configuration usage while supporting complete customization at personal, team, company, and project levels.
+The BC Code Intelligence MCP Server uses a **simple layered architecture** that enables zero-configuration usage while supporting customization at team, company, and project levels.
 
 ## 🎯 What Are Knowledge Layers?
 
@@ -18,46 +18,34 @@ Layers are resolved from **highest to lowest priority**, with higher layers over
 
 ```
 ┌─────────────────────────────────────────┐
-│  Layer 5: Project-Local Overrides      │ ← 🥇 Highest Priority (Always Wins)
-│  (./bcbp-overrides/ in project root)   │
+│  Project-Local Overrides (Priority 100) │ ← 🥇 Highest Priority (Always Wins)
+│  (./bc-code-intel-overrides/)           │
 ├─────────────────────────────────────────┤
-│  Layer 4: Personal Customizations      │ ← 🥈 Your personal BC patterns
-│  (User's fork or local modifications)  │
+│  Team Standards (Priority 50)          │ ← � Team-specific practices
+│  (Team Git repository)                 │
 ├─────────────────────────────────────────┤
-│  Layer 3: Team/Department Standards    │ ← 🥉 Team-specific practices
-│  (Team repository or shared drive)     │
+│  Company Standards (Priority 25)       │ ← 🥉 Corporate standards
+│  (Company Git repository)              │
 ├─────────────────────────────────────────┤
-│  Layer 2: Company/Organization Rules   │ ← 🏢 Corporate standards
-│  (Corporate knowledge repository)      │
-├─────────────────────────────────────────┤
-│  Layer 1: Industry/Partner Patterns    │ ← 🏭 ISV or partner knowledge
-│  (ISV or partner knowledge bases)      │
-├─────────────────────────────────────────┤
-│  Layer 0: Embedded BC Knowledge Base   │ ← 🛡️ Fallback (Default)
+│  Embedded BC Knowledge (Priority 0)    │ ← 🛡️ Fallback (Default)
 │  (Ships with MCP server package)       │
 └─────────────────────────────────────────┘
 ```
 
-## 🚀 Progressive Complexity
+## 🚀 Getting Started
 
-### Level 1: Zero Configuration 
-**Perfect for individual developers and getting started**
-
-```bash
-npm install bc-knowledgebase-mcp
-```
-
-Uses embedded knowledge + automatic project override detection.
-
-### Level 2: Environment Variable
-**Great for consistent team environments**
+### Zero Configuration (Instant Start)
+**Perfect for individual developers**
 
 ```bash
-export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
+npm install -g bc-code-intelligence-mcp
+bc-code-intelligence-mcp
 ```
 
-### Level 3: Configuration File
-**Ideal for structured team setups**
+Uses embedded knowledge only - just works out of the box.
+
+### Basic Team Setup
+**Add a company knowledge repository**
 
 ```json
 {
@@ -65,14 +53,20 @@ export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
     {
       "name": "embedded",
       "priority": 0,
-      "source": { "type": "embedded" }
+      "source": { "type": "embedded" },
+      "enabled": true
     },
     {
       "name": "company",
-      "priority": 20,
+      "priority": 25,
       "source": { 
         "type": "git", 
-        "location": "https://github.com/company/bc-knowledge" 
+        "url": "https://github.com/company/bc-knowledge" 
+      },
+      "enabled": true,
+      "auth": {
+        "type": "token",
+        "token_env_var": "GITHUB_TOKEN"
       }
     },
     {
@@ -80,29 +74,42 @@ export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
       "priority": 100,
       "source": { 
         "type": "local", 
-        "location": "./bcbp-overrides" 
-      }
+        "path": "./bc-code-intel-overrides" 
+      },
+      "enabled": true
     }
   ]
 }
 ```
 
-### Level 4: Advanced Enterprise
-**For complex multi-team organizations**
+### Multi-Team Organization
+**For organizations with multiple teams**
 
 ```json
 {
   "layers": [
-    { "name": "embedded", "priority": 0 },
-    { "name": "industry", "priority": 10, "patterns": ["compliance/*"] },
-    { "name": "company", "priority": 20 },
-    { "name": "division", "priority": 25 },
-    { "name": "team", "priority": 30, "patterns": ["performance/*"] },
-    { "name": "personal", "priority": 40 },
-    { "name": "project", "priority": 100 }
-  ],
-  "merge_strategy": "smart",
-  "cache_policy": "aggressive"
+    { "name": "embedded", "priority": 0, "source": { "type": "embedded" }, "enabled": true },
+    { 
+      "name": "company", 
+      "priority": 25, 
+      "source": { "type": "git", "url": "https://github.com/company/bc-standards" },
+      "enabled": true,
+      "auth": { "type": "token", "token_env_var": "GITHUB_TOKEN" }
+    },
+    { 
+      "name": "team", 
+      "priority": 50, 
+      "source": { "type": "git", "url": "https://github.com/company/team-patterns" },
+      "enabled": true,
+      "auth": { "type": "token", "token_env_var": "GITHUB_TOKEN" }
+    },
+    { 
+      "name": "project", 
+      "priority": 100, 
+      "source": { "type": "local", "path": "./bc-code-intel-overrides" },
+      "enabled": true
+    }
+  ]
 }
 ```
 
@@ -110,28 +117,26 @@ export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
 
 ### Resolution Process
 
-1. **Query arrives**: `get_topic_content("performance/sift-optimization")`
+1. **Query arrives**: `search_topics("performance optimization")`
 2. **Check highest priority layers first**: Project → Team → Company → Embedded
 3. **Apply overrides**: If project has override, use it; otherwise continue down
-4. **Merge content**: Combine or replace based on merge strategy
-5. **Return result**: Final content with source layer information
+4. **Return result**: Final content with source layer information
 
 ### Example Resolution
 
 ```typescript
-// Query: "performance/sift-optimization"
+// Query: "performance/caching-strategies"
 
 // Project Layer (Priority 100): 
-//   ❌ No override found
+//   ❌ No override found in ./bc-code-intel-overrides/
 
-// Team Layer (Priority 30):
-//   ✅ Found: "performance/sift-disabled.md"
-//   📋 Override rule: Replace embedded SIFT content
-//   ⚠️  Company policy: SIFT disabled for this team
+// Team Layer (Priority 50):
+//   ✅ Found: "domains/performance/team-caching.md"
+//   📋 Team-specific caching approach for our architecture
 
 // Result: Team override returned
-//   Source: "team-layer"
-//   Content: "SIFT is disabled per company policy..."
+//   Source: "team"
+//   Content: "For our specific architecture, use appropriate caching..."
 ```
 
 ## 📂 Layer Source Types
@@ -144,9 +149,12 @@ export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
   "name": "embedded",
   "priority": 0,
   "source": { "type": "embedded" },
-  "description": "Default BC knowledge base (87+ topics)"
+  "enabled": true
 }
 ```
+- 87+ BC topics across 24 domains
+- 14 specialist definitions
+- Always available as fallback
 
 ### Local Directory Layer
 **Files on your local filesystem**
@@ -157,17 +165,18 @@ export BCBP_KNOWLEDGE_URL="https://github.com/company/bc-knowledge"
   "priority": 100,
   "source": { 
     "type": "local", 
-    "location": "./bcbp-overrides" 
-  }
+    "path": "./bc-code-intel-overrides" 
+  },
+  "enabled": true
 }
 ```
 
 Directory structure:
 ```
-bcbp-overrides/
+bc-code-intel-overrides/
 ├── domains/
 │   ├── performance/
-│   │   └── our-sift-rules.md
+│   │   └── our-caching-strategy.md
 │   └── security/
 │       └── company-auth.md
 ├── specialists/
@@ -182,226 +191,153 @@ bcbp-overrides/
 ```json
 {
   "name": "company",
-  "priority": 20,
+  "priority": 25,
   "source": { 
     "type": "git",
-    "location": "https://github.com/company/bc-knowledge",
-    "branch": "main",
-    "subpath": "knowledge-base/"
+    "url": "https://github.com/company/bc-knowledge",
+    "branch": "main"
   },
+  "enabled": true,
   "auth": {
     "type": "token",
-    "env_var": "GITHUB_TOKEN"
-  }
-}
-```
-
-### HTTP Endpoint Layer
-**Web-hosted knowledge**
-
-```json
-{
-  "name": "industry",
-  "priority": 10,
-  "source": { 
-    "type": "http",
-    "location": "https://api.company.com/bc-knowledge/",
-    "headers": {
-      "Authorization": "Bearer ${API_TOKEN}"
-    }
-  }
-}
-```
-
-### NPM Package Layer
-**Published npm packages**
-
-```json
-{
-  "name": "isv-patterns",
-  "priority": 15,
-  "source": { 
-    "type": "npm",
-    "location": "@isv-company/bc-patterns",
-    "version": "^2.1.0"
+    "token_env_var": "GITHUB_TOKEN"
   }
 }
 ```
 
 ## ⚙️ Layer Configuration Options
 
-### Pattern Filtering
-**Apply layers only to specific domains or patterns**
+### Authentication Options
+
+#### GitHub Token Authentication
+```bash
+export GITHUB_TOKEN="ghp_your_token_here"
+```
 
 ```json
 {
-  "name": "security-team",
-  "priority": 30,
-  "patterns": [
-    "security/*",
-    "authentication/*", 
-    "authorization/*"
-  ],
-  "source": { "type": "git", "location": "..." }
+  "auth": {
+    "type": "token",
+    "token_env_var": "GITHUB_TOKEN"
+  }
 }
 ```
 
-### Version Compatibility
-**Layer-specific BC version requirements**
-
+#### SSH Key Authentication
 ```json
 {
-  "name": "legacy-patterns",
-  "priority": 10,
-  "version_filter": "14..19",
-  "source": { "type": "git", "location": "..." }
+  "auth": {
+    "type": "ssh", 
+    "key_path": "~/.ssh/id_rsa"
+  }
 }
 ```
 
 ### Cache Configuration
-**Layer-specific caching behavior**
+**Control how layers are cached**
 
 ```json
 {
-  "name": "remote-knowledge",
-  "priority": 20,
-  "cache_duration": "24h",
-  "cache_strategy": "aggressive",
-  "source": { "type": "git", "location": "..." }
+  "cache": {
+    "strategy": "moderate",
+    "ttl": {
+      "git": "1h",
+      "local": "immediate",
+      "embedded": "permanent"
+    }
+  }
 }
 ```
 
-### Conditional Loading
-**Load layers based on conditions**
+### Layer Priority Rules
+- **Higher numbers override lower numbers**
+- **Project layers typically use priority 100+**
+- **Team layers typically use priority 40-60**
+- **Company layers typically use priority 10-30**
+- **Embedded layer always uses priority 0**
 
-```json
-{
-  "name": "dev-patterns",
-  "priority": 25,
-  "conditions": {
-    "environment": "development",
-    "bc_version": "23+",
-    "features": ["preview"]
-  },
-  "source": { "type": "local", "location": "./dev-overrides" }
-}
-```
+## 🔄 How Content Override Works
 
-## 🔄 Merge Strategies
-
-### Replace Strategy (Default)
-**Higher layer completely replaces lower layer**
+### Simple Override (Default)
+**Higher layer completely replaces lower layer content**
 
 ```yaml
-# Team layer: performance/sift-disabled.md
+# Team layer: domains/performance/team-caching.md
 ---
-merge_strategy: "replace"
+title: "Team Caching Strategy"
+domain: "performance"
 ---
-# SIFT Disabled - Team Policy
-SIFT is completely disabled for this team.
+# Our Team's Caching Approach
+We use appropriate caching strategies for our specific architecture needs.
 ```
 
-### Overlay Strategy  
-**Merge specific sections while keeping others**
+### Content Structure
+**All layers use the same markdown format**
 
 ```yaml
-# Company layer: performance/sift-enhanced.md
+# Any layer: domains/api-design/rest-patterns.md
 ---
-merge_strategy: "overlay"
-sections_to_override: ["best-practices", "anti-patterns"]
+title: "REST API Patterns"
+domain: "api-design"
+bc_versions: "18+"
+tags: ["api", "rest", "company-specific"]
 ---
-# Company SIFT Enhancement
-## Best Practices (Company-Specific)
-[Override this section]
-
-## Anti-Patterns (Company-Specific)  
-[Override this section]
-
-[Other sections from embedded layer preserved]
+# Company REST Standards
+[Content here...]
 ```
 
-### Smart Strategy
-**Intelligent merging based on content type**
+## 🎯 Real-World Examples
 
-```yaml
-# Project layer: api-design/enhanced-security.md
----
-merge_strategy: "smart"
----
-# Enhanced Security Requirements
-
-## Additional Requirements (Merged)
-- Multi-factor authentication required
-- Rate limiting mandatory
-
-[Existing requirements from lower layers preserved and merged]
-```
-
-## 🎯 Real-World Layer Examples
-
-### ISV Scenario
-**Software vendor with customer deployments**
+### Small Team Setup
+**Simple company + project overrides**
 
 ```json
 {
   "layers": [
-    { "name": "embedded", "priority": 0 },
+    { "name": "embedded", "priority": 0, "source": { "type": "embedded" }, "enabled": true },
     { 
-      "name": "isv-product", 
-      "priority": 10,
-      "source": { "type": "npm", "location": "@isv/bc-patterns" }
+      "name": "company", 
+      "priority": 25, 
+      "source": { "type": "git", "url": "https://github.com/company/bc-standards" },
+      "enabled": true,
+      "auth": { "type": "token", "token_env_var": "GITHUB_TOKEN" }
     },
     { 
-      "name": "customer-specific", 
-      "priority": 20,
-      "source": { "type": "git", "location": "${CUSTOMER_REPO}" }
-    },
-    { 
-      "name": "deployment", 
-      "priority": 100,
-      "source": { "type": "local", "location": "./deployment-overrides" }
+      "name": "project", 
+      "priority": 100, 
+      "source": { "type": "local", "path": "./bc-code-intel-overrides" },
+      "enabled": true
     }
   ]
 }
 ```
 
-### Enterprise Multi-Team
-**Large organization with multiple BC teams**
+### Multi-Team Organization
+**Company → Team → Project hierarchy**
 
 ```json
 {
   "layers": [
-    { "name": "embedded", "priority": 0 },
-    { "name": "enterprise-standards", "priority": 10 },
-    { "name": "division-patterns", "priority": 20 },
-    { "name": "team-specializations", "priority": 30 },
-    { "name": "personal-preferences", "priority": 40 },
-    { "name": "project-requirements", "priority": 100 }
-  ]
-}
-```
-
-### Consultant Setup
-**BC consultant working with multiple clients**
-
-```json
-{
-  "layers": [
-    { "name": "embedded", "priority": 0 },
+    { "name": "embedded", "priority": 0, "source": { "type": "embedded" }, "enabled": true },
     { 
-      "name": "personal-library", 
-      "priority": 10,
-      "source": { "type": "local", "location": "~/bc-patterns" }
-    },
-    { 
-      "name": "client-standards", 
+      "name": "company-standards", 
       "priority": 20,
-      "source": { "type": "git", "location": "${CLIENT_KNOWLEDGE_REPO}" }
+      "source": { "type": "git", "url": "https://github.com/company/bc-enterprise-standards" },
+      "enabled": true,
+      "auth": { "type": "token", "token_env_var": "GITHUB_TOKEN" }
     },
     { 
-      "name": "project-specific", 
+      "name": "team-patterns", 
+      "priority": 50,
+      "source": { "type": "git", "url": "https://github.com/company/manufacturing-team-bc" },
+      "enabled": true,
+      "auth": { "type": "token", "token_env_var": "GITHUB_TOKEN" }
+    },
+    { 
+      "name": "project-customizations", 
       "priority": 100,
-      "source": { "type": "local", "location": "./project-overrides" }
+      "source": { "type": "local", "path": "./bc-code-intel-overrides" },
+      "enabled": true
     }
   ]
 }
@@ -409,63 +345,57 @@ merge_strategy: "smart"
 
 ## 🔍 Layer Inspection and Debugging
 
-### View Active Layers
+### Check Layer Status
 ```bash
-# Show current layer configuration
-bc-mcp --show-layers
+# Check current configuration and layer status
+bc-code-intel --status
 
-# Show layer resolution for specific topic
-bc-mcp --trace-resolution "performance/sift-optimization"
+# Debug layer loading
+bc-code-intel --debug-layers
+
+# Test specific layer
+bc-code-intel --test-layer company-standards
 ```
 
-### Debug Layer Loading
+### View Layer Content
 ```bash
-# Debug layer loading issues
-DEBUG=bcbp:layers bc-mcp
+# List all loaded content
+bc-code-intel --list-content
 
-# Validate layer configuration
-bc-mcp --validate-layers
+# Show content from specific layer  
+bc-code-intel --list-content --layer team
+
+# Search for specific topic
+bc-code-intel --search-topic "caching strategies"
 ```
 
-### Layer Health Check
-```bash
-# Check all layers are accessible
-bc-mcp --health-check-layers
-
-# Test layer resolution performance
-bc-mcp --benchmark-layers
-```
-
-## 🛡️ Layer Security and Best Practices
+## 🛡️ Best Practices
 
 ### Security Considerations
 - **Validate sources**: Only load from trusted repositories
 - **Use authentication**: Secure access to private knowledge
-- **Scan content**: Check for malicious or inappropriate content
-- **Limit permissions**: Restrict what layers can override
+- **Limit permissions**: Use read-only tokens when possible
 
-### Best Practices
+### Configuration Best Practices
 - **Start simple**: Begin with embedded + project layers
-- **Layer gradually**: Add organizational layers as needed
+- **Add gradually**: Add organizational layers as needed
 - **Document overrides**: Clearly explain why overrides exist
 - **Version control**: Keep layer configurations in git
-- **Test changes**: Validate layer configurations before deployment
+- **Test changes**: Validate layer configurations before sharing
 
 ### Anti-Patterns to Avoid
-- ❌ **Too many layers**: More than 5-6 layers becomes complex
-- ❌ **Circular dependencies**: Layer A depends on Layer B depends on Layer A
+- ❌ **Too many layers**: More than 4-5 layers becomes complex
 - ❌ **Conflicting priorities**: Multiple layers with same priority
-- ❌ **Overly specific patterns**: Create maintainability issues
 - ❌ **No fallback**: Always ensure embedded layer is available
+- ❌ **Complex authentication**: Keep auth simple and documented
 
 ## 🔗 Related Documentation
 
-- **[Configuration Layers](Configuration-Layers)** - Detailed configuration guide
+- **[Enterprise Configuration](Enterprise-Configuration)** - Detailed layer configuration guide
 - **[Override System](Override-System)** - How to create effective overrides
 - **[Knowledge Overrides](Knowledge-Overrides)** - Content creation guide
-- **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team setups
 - **[Troubleshooting](Troubleshooting)** - Common layer issues
 
 ---
 
-*Understanding layers is key to maximizing the MCP server's flexibility. Continue to [Configuration Layers](Configuration-Layers) for detailed setup instructions.*
+*Understanding layers is key to maximizing the MCP server's flexibility. Continue to [Enterprise Configuration](Enterprise-Configuration) for detailed setup instructions.*

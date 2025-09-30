@@ -1042,7 +1042,7 @@ roi_framework:
 ## 🔗 Related Documentation
 
 - **[Knowledge Overrides](Knowledge-Overrides)** - Creating custom knowledge content
-- **[Custom Specialists](Custom-Specialists)** - Building domain-focused AI personas
+
 - **[Integration Patterns](Integration-Patterns)** - Integrating methodologies into workflows
 - **[Methodology Framework](Methodology-Framework)** - Understanding the core methodology system
 

@@ -603,10 +603,9 @@ bc-mcp --override-memory-profile
 
 ## 🔗 Related Documentation
 
-- **[Configuration Layers](Configuration-Layers)** - Setting up layer architecture
+- **[Enterprise Configuration](Enterprise-Configuration)** - Setting up multi-team layer architecture
 - **[Knowledge Overrides](Knowledge-Overrides)** - Content creation guide
 - **[Version Compatibility](Version-Compatibility)** - Managing BC version differences
-- **[Enterprise Configuration](Enterprise-Configuration)** - Large-scale override management
 
 ---
 

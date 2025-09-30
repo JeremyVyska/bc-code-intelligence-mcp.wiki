@@ -509,7 +509,7 @@ long_term_benefits:
 - **[Specialists System](Specialists-System)** - Complete specialist documentation and constitutional constraints
 - **[Methodology Framework](Methodology-Framework)** - Systematic workflow processes and constitutional enforcement
 - **[Common Scenarios](Common-Scenarios)** - Real-world workflow orchestration examples
-- **[API Reference](API-Reference)** - Technical implementation and integration patterns
+
 
 ---
 
@@ -1026,9 +1026,9 @@ investment_priorities:
 ## 🔗 Related Documentation
 
 - **[Common Scenarios](Common-Scenarios)** - Real-world usage examples
-- **[Configuration Examples](Configuration-Examples)** - Practical configuration patterns
+- **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team layer configuration patterns
 - **[Troubleshooting](Troubleshooting)** - Problem resolution guidance
-- **[Performance Optimization](Performance-Optimization)** - System performance best practices
+
 
 ---
 

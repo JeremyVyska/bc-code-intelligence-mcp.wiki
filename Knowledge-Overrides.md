@@ -643,10 +643,10 @@ bc-mcp --check-bc-compatibility ./topic.md --version 23.1
 ## 🔗 Related Documentation
 
 - **[Override System](Override-System)** - Understanding override mechanics
-- **[Configuration Layers](Configuration-Layers)** - Setting up layer architecture
+- **[Enterprise Configuration](Enterprise-Configuration)** - Setting up multi-team layer architecture
 - **[Version Compatibility](Version-Compatibility)** - Managing BC version requirements
-- **[Custom Specialists](Custom-Specialists)** - Creating AI personas
+- **[Specialists System](Specialists-System)** - Understanding built-in AI personas
 
 ---
 
-*Ready to create custom specialists? Continue to [Custom Specialists](Custom-Specialists) to build domain-focused AI personas.*
+*Ready to learn about specialists? Continue to [Specialists System](Specialists-System) to understand the built-in AI personas.*

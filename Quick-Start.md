@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-Get productive with the BC Knowledge Base MCP Server in just 10 minutes! This guide walks you through the essential features and common workflows.
+Get productive with the BC Code Intelligence MCP Server in just 10 minutes! This guide walks you through the essential features and common workflows.
 
 ## 🎯 Your First 10 Minutes
 
@@ -68,11 +68,9 @@ Ask: "Start a systematic performance analysis of my BC code"
 
 The system will guide you through proven methodologies with step-by-step instructions.
 
-## � **NEW in v1.0.0: Workflow Orchestration**
+#### 🚀 **NEW in v1.0.0: Methodology Framework**
 
-**Experience revolutionary workflow orchestration in just 5 minutes!**
-
-### ⚡ Instant Workflow Discovery
+**Experience structured development methodologies in just 5 minutes!**
 
 In any MCP-compatible client, workflows appear automatically as **discoverable prompts**:
 
@@ -158,7 +156,7 @@ Ask: "Get workflow status for workflow-abc123"
   "progress_percentage": 33,
   "current_specialist": "Dean (Performance)",
   "next_specialist": "Sam (Developer)",
-  "constitutional_gates": {
+  "quality_gates": {
     "extensibility_compliance": true,
     "performance_consideration": false,  // ← Still working on this
     "test_coverage_planned": false
@@ -233,10 +231,10 @@ analyze_code_patterns(
 )
 ```
 
-### 🔄 **NEW: Workflow Orchestration Tools**
+### 🔄 **NEW: Methodology Tools**
 
 #### **MCP Prompts (Workflow Discovery)**
-The easiest way to start workflows - they appear automatically in your client:
+The easiest way to start methodologies - they appear automatically in your client:
 
 ```
 # Start workflows directly through prompts:
@@ -275,7 +273,7 @@ get_workflow_status({
   workflow_id: "workflow-abc123"
 })
 
-# Response shows current phase, specialist, progress %, constitutional gates
+# Response shows current phase, specialist, progress %, quality gates
 ```
 
 #### `get_workflow_guidance`
@@ -362,7 +360,7 @@ get_optimization_workflow(
 
 ### Set Your BC Version
 
-Create `.bcbp-config.json`:
+Create `bc-code-intel-config.json`:
 
 ```json
 {
@@ -379,10 +377,10 @@ export BC_VERSION="23.1"
 
 ### Enable Project Overrides
 
-Create `./bcbp-overrides/` directory:
+Create `./bc-code-intel-overrides/` directory:
 
 ```
-bcbp-overrides/
+bc-code-intel-overrides/
 ├── domains/
 │   └── performance/
 │       └── our-sift-rules.md
@@ -558,10 +556,10 @@ workflow_upgrade_planning({
 
 ## 🔗 What's Next?
 
-**Master Workflow Orchestration:**
+**Master Methodology Framework:**
 
 1. **[Specialists System](Specialists-System)** - Meet all 14 specialists and their expertise
-2. **[Methodology Framework](Methodology-Framework)** - Understand constitutional gates and validation
+2. **[Methodology Framework](Methodology-Framework)** - Understand quality gates and validation
 3. **[Common Scenarios](Common-Scenarios)** - Explore real-world workflow examples
 4. **[Best Practices](Best-Practices)** - Maximize workflow effectiveness
 
@@ -569,8 +567,8 @@ workflow_upgrade_planning({
 
 5. **[MCP Tools Reference](MCP-Tools-Reference)** - Master all available tools and prompts
 6. **[Knowledge System](Knowledge-System)** - Understand the BC knowledge domains
-7. **[Configuration Layers](Configuration-Layers)** - Customize for your environment
-8. **[Architecture Deep Dive](Architecture-Deep-Dive)** - Understand the workflow orchestration engine
+7. **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team layer configuration
+8. **[Architecture Deep Dive](Architecture-Deep-Dive)** - Understand the methodology framework
 
 ## 📞 Getting Help
 
@@ -583,8 +581,8 @@ Ask: "Show me the systematic analysis methodology"
 
 **Need deeper help?**
 - [Troubleshooting Guide](Troubleshooting)
-- [Community Discussions](https://github.com/your-org/bc-knowledgebase-mcp/discussions)
-- [GitHub Issues](https://github.com/your-org/bc-knowledgebase-mcp/issues)
+- [Community Discussions](https://github.com/your-org/bc-code-intelligence-mcp/discussions)
+- [GitHub Issues](https://github.com/your-org/bc-code-intelligence-mcp/issues)
 
 ---
 

@@ -35,25 +35,24 @@ The BC Code Intelligence MCP Server delivers **Enhanced Developer Workflows** - 
 
 ### Core Features
 - **[MCP Tools Reference](MCP-Tools-Reference)** - Complete guide to all available tools
-- **[Workflow Orchestration](Methodology-Framework)** - Structured development workflows
+- **[Methodology Framework](Methodology-Framework)** - Structured development approaches
 - **[Specialists System](Specialists-System)** - Meet your 14 AI development experts
 - **[Knowledge System](Knowledge-System)** - Understanding the BC knowledge domains
 
 ### Advanced Usage
 - **[Layer System Overview](Layer-System-Overview)** - Understanding the layered knowledge architecture
-- **[Configuration Layers](Configuration-Layers)** - Embedded, company, team, and project layers
 - **[Knowledge Overrides](Knowledge-Overrides)** - Creating custom knowledge content
-- **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team and corporate setups
+- **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team configuration and layer setup
 
 ### Examples & Best Practices
 - **[Common Scenarios](Common-Scenarios)** - Real-world usage patterns
-- **[Configuration Examples](Configuration-Examples)** - Sample setups for different needs
+- **[Enterprise Configuration](Enterprise-Configuration)** - Multi-team layer setups and Git configuration
 - **[Best Practices](Best-Practices)** - Proven patterns from successful deployments
 - **[Case Studies](Case-Studies)** - How teams use the MCP server
 
 ### Developer Resources
 - **[Contributing Guide](Contributing-Guide)** - How to contribute to the project
-- **[API Reference](API-Reference)** - Technical API documentation
+
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
 ## 🏢 Who Benefits?
@@ -70,13 +69,13 @@ The BC Code Intelligence MCP Server delivers **Enhanced Developer Workflows** - 
 
 ### **Solution Architects**
 - **Architecture Reviews**: Systematic evaluation workflows for solutions
-- **Design Validation**: Constitutional gates ensure extensibility and performance
+- **Design Validation**: Structured validation ensures extensibility and performance
 - **Pattern Guidance**: Proven integration and design patterns
 
 ### **Consultants & ISVs**
 - **Client Delivery**: Demonstrate systematic, professional approaches
 - **Knowledge Transfer**: Document and share methodologies with clients
-- **Quality Differentiation**: Constitutional compliance sets you apart
+- **Quality Differentiation**: BC best practices set you apart
 
 ## 🌟 Key Benefits
 
@@ -93,7 +92,7 @@ The BC Code Intelligence MCP Server delivers **Enhanced Developer Workflows** - 
 ### **🔄 Intelligent Automation**
 - **Discoverable Workflows**: MCP Prompts make workflows instantly accessible
 - **Session Management**: Track progress across complex, multi-day workflows
-- **Constitutional Gates**: Automated compliance with BC development principles
+- **Quality Standards**: Automated compliance with BC development principles
 
 ### **🌐 Universal Compatibility**
 - **Client-Agnostic**: Works in Claude, VS Code, Cursor, and any MCP client
@@ -102,7 +101,6 @@ The BC Code Intelligence MCP Server delivers **Enhanced Developer Workflows** - 
 
 ## 📚 Related Resources
 
-- **[Main Repository](https://github.com/JeremyVyska/bc-knowledgebase-mcp)** - Source code and releases
-- **[Knowledge Content](https://github.com/JeremyVyska/bc-knowledgebase)** - The underlying BC knowledge base
+- **[Main Repository](https://github.com/JeremyVyska/bc-code-intelligence-mcp)** - Source code and releases
+- **[Knowledge Content](https://github.com/JeremyVyska/bc-code-intelligence)** - The underlying BC knowledge base
 - **[MCP Protocol](https://modelcontextprotocol.io/)** - Learn about Model Context Protocol
-- **[Community Discussions](https://github.com/JeremyVyska/bc-knowledgebase-mcp/discussions)** - Get help and share experiences

@@ -630,7 +630,7 @@ interface CompatibilityDashboard {
 ## 🔗 Related Documentation
 
 - **[Layer System Overview](Layer-System-Overview)** - Understanding version context inheritance
-- **[Configuration Layers](Configuration-Layers)** - Setting up version-aware layers
+- **[Enterprise Configuration](Enterprise-Configuration)** - Setting up version-aware multi-team layers
 - **[Override System](Override-System)** - Creating version-specific overrides
 - **[Knowledge System](Knowledge-System)** - Version-aware knowledge structure
 

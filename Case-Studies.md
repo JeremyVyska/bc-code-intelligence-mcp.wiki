@@ -803,7 +803,7 @@ proven_best_practices:
 ## 🔗 Related Documentation
 
 - **[Enterprise Configuration](Enterprise-Configuration)** - Enterprise implementation strategies
-- **[Performance Optimization](Performance-Optimization)** - Performance optimization techniques
+
 - **[Best Practices](Best-Practices)** - Implementation best practices
 - **[Troubleshooting](Troubleshooting)** - Common implementation challenges
 

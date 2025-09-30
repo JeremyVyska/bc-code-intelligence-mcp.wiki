@@ -1239,9 +1239,9 @@ class TestReporter {
 ## 🔗 Related Documentation
 
 - **[Contributing Guide](Contributing-Guide)** - How to contribute to testing
-- **[Performance Optimization](Performance-Optimization)** - Performance testing strategies
-- **[Security Considerations](Security-Considerations)** - Security testing requirements
-- **[API Reference](API-Reference)** - API testing examples
+
+
+
 
 ---
 
