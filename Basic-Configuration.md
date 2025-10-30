@@ -60,6 +60,13 @@ Create `bc-code-intel-config.json` in your project root:
 }
 ```
 
+> 💡 **Need Help Choosing Your Configuration Approach?**
+> 
+> The **Chris Config specialist** can help you determine the best configuration level for your scenario. Ask questions like:
+> - "Should I use user-level or project-level config for my team?"
+> - "How do I configure Git layer authentication for my organization?"
+> - "What's the best way to share team standards across projects?"
+
 ### Level 3: Multi-Team Setup
 **For teams using shared knowledge repositories**
 

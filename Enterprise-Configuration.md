@@ -35,6 +35,14 @@ Company Layer (Priority 25)      ← Git repo: company-bc-standards
 Embedded Layer (Priority 0)      ← Built-in BC knowledge base
 ```
 
+> 💡 **Configuring for Your Organization?**
+> 
+> The **Chris Config specialist** can help you design the optimal layer structure for your enterprise setup. Get help with:
+> - Choosing layer priorities for your organizational hierarchy
+> - Setting up Git authentication (GitHub tokens, SSH keys, private repos)
+> - Designing team and department layer structures
+> - Troubleshooting multi-team configuration conflicts
+
 ## ⚙️ Multi-Team Configuration
 
 ### Configuration File Structure

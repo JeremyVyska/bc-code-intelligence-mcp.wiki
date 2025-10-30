@@ -34,6 +34,12 @@ Layers are resolved from **highest to lowest priority**, with higher layers over
 
 ## 🚀 Getting Started
 
+> 🆕 **v1.5.3 Configuration Enhancement**
+> 
+> You can now use BOTH user-level (`~/.bc-code-intel/config.json`) and project-level (`bc-code-intel-config.json`) configuration files. They merge intelligently with project configs taking priority over user configs at the same priority level.
+> 
+> For help with your specific configuration scenario, ask the **Chris Config specialist**.
+
 ### Zero Configuration (Instant Start)
 **Perfect for individual developers**
 

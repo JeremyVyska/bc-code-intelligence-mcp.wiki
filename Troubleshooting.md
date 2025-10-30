@@ -343,6 +343,14 @@ export BCKB_CONFIG_PATH="$HOME/.bckb/config.yaml"
 
 ### Layer Configuration Issues
 
+> 💡 **Configuration Issues?**
+> 
+> The **Chris Config specialist** can diagnose configuration problems specific to your setup. Ask about:
+> - "Why isn't my configuration file being discovered?"
+> - "How do user and project configs merge in v1.5.3+?"
+> - "Why are my layer priorities conflicting?"
+> - "How do I troubleshoot Git layer authentication?"
+
 #### Layer Override Problems
 ```yaml
 # Common layer configuration issues
